@@ -50,6 +50,7 @@ const ui = {
 };
 
 const order = {
+  scene: 3,
   recall: 1, prosepolisher: 3,
   phone: 1, "scene-director": 1, "event-calendar": 1, "persona-atelier": 2, organizer: 3,
   observer: 1, "supernatural-codex": 1, "reproductive-system": 2, facets: 2, estate: 1,
@@ -57,6 +58,7 @@ const order = {
 };
 let selectedPlugin = "phone";
 const summaries = {
+  scene: ["Иллюстрации к ролевой и общий гардероб из 409 нарядов.", "Roleplay illustrations and a shared wardrobe of 409 outfits.", "角色扮演插图与包含 409 套服装的共享衣橱。"],
   recall: ["Память и хроника для ролевых чатов на 3 000+ сообщений.", "Memory and a chronicle for roleplay chats with 3,000+ messages.", "为 3,000 条以上消息的角色扮演聊天记录记忆和纪事。"],
   prosepolisher: ["Повторы в ответах персонажей: поиск, автоанализ и исключения.", "Find repeated phrases, analyze new replies, and manage exceptions.", "查找角色回复中的重复词句，自动分析并设置例外。"],
   phone: ["Переписка, звонки и соцсети прямо внутри ролевой.", "Text, call and browse social apps inside your roleplay.", "在角色扮演中发消息、通话和浏览社交应用。"],
@@ -99,6 +101,7 @@ function downloadLink(file, label) {
 
 // Dates are first appearances in the site repository. Likes are from the Tavo Hub snapshot on 2026-11-13.
 const pluginDates = {
+  scene: "2026-12-04",
   recall: "2026-11-21", prosepolisher: "2026-11-21",
   phone: "2026-10-08", "scene-director": "2026-10-30", "event-calendar": "2026-10-22",
   "persona-atelier": "2026-10-30", organizer: "2026-10-04", "prompt-debugger": "2026-10-05"
@@ -119,7 +122,7 @@ let sortMode = "new";
 function pluginBadges(id) {
   const badges = pluginLabels[lang].badges;
   const names = [];
-  if (["recall", "prosepolisher"].includes(id)) names.push(badges[0]);
+  if (["scene", "recall", "prosepolisher"].includes(id)) names.push(badges[0]);
   if (pluginLikes[id] >= 39) names.push(badges[1]);
   if (["scene-director", "event-calendar", "persona-atelier", "facets", "estate", "recall"].includes(id)) names.push(badges[2]);
   if (id !== "love-lab") names.push(badges[3]);
@@ -341,6 +344,14 @@ const detailText = {
 };
 
 const previewCaptions = {
+  "reproductive-system-cycle": ["Сводка цикла", "Cycle overview", "周期概览"],
+  "reproductive-system-pregnancy": ["Беременность и срок", "Pregnancy timeline", "孕期进度"],
+  "reproductive-system-family": ["Семья", "Family", "家庭"],
+  "phone-telegram": ["Telegram", "Telegram", "Telegram"],
+  "phone-settings": ["Настройки Phone", "Phone settings", "手机设置"],
+  "scene-create": ["Создание иллюстраций", "Create illustrations", "创作插图"],
+  "scene-models": ["Подключение моделей", "Model connections", "模型连接"],
+  "scene-wardrobe": ["Общий гардероб", "Shared wardrobe", "共享衣橱"],
   peonyset: ["Переписка", "Messenger", "聊天窗口"],
   "peonyset-twist": ["Сюжетный поворот", "Plot twist", "剧情转折"],
   jade: ["Талисман", "Talisman", "符箓"],
@@ -394,7 +405,7 @@ function openPlugin(id) {
   content.innerHTML = `<div class="detail-head"><img src="${assetUrl("assets/" + id + ".webp")}" alt="" width="80" height="80">
     <div><span class="category">${item.t.join(" · ")} · v${pluginDownloads[item.f].version}</span><h2 id="detail-title">${item.n}</h2></div></div>
     <p class="dialog-desc">${item.d}</p>
-    ${item.credit ? `<p class="dialog-note">${item.credit} <a class="text-link" href="${item.source}" target="_blank" rel="noopener">GitHub</a></p>` : ""}
+    ${item.credit ? `<p class="dialog-note">${item.credit} <a class="text-link" href="${item.source}" target="_blank" rel="noopener">${item.sourceLabel || "GitHub"}</a></p>` : ""}
     ${previewGallery(id)}
     <p class="dialog-note">${words.installNote}</p>
     <div class="actions">${downloadLink(item.f, t.dl + " .tpg")}<a class="button secondary" href="guide.html#plugins">${words.install} ↗</a></div>`;

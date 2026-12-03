@@ -1,5 +1,59 @@
 const siteNews = [
   {
+    "date": "2026-12-04",
+    "ru": {
+      "title": "Scene и два крупных обновления",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Новый Scene 2.15.19 — иллюстрации к ролевой с NovelAI, NanoBanana и Tensor.Art. Общий гардероб из 409 нарядов, референсы, комиксы и Silken Flow."
+        },
+        {
+          "plugin": "phone",
+          "text": "Phone обновлён с 1.42.0 до 1.45.8: Telegram с каталогом каналов, Live Activities и инициатива CHAR/NPC после публичных событий. Улучшены распознавание фото и генерация изображений; исправлены фото NovelAI в Twitter и добавлен повтор неудачных снимков."
+        },
+        {
+          "plugin": "reproductive-system",
+          "text": "Reproductive System обновлён с 4.0.0 до 4.2.2: новый интерфейс цикла, беременности и семьи, улучшенное восстановление событий из истории RP и встроенные розовые иллюстрации стадий беременности, доступные без загрузки из сети."
+        }
+      ]
+    },
+    "en": {
+      "title": "Scene and two major updates",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "New Scene 2.15.19 — roleplay illustrations with NovelAI, NanoBanana and Tensor.Art. A shared wardrobe of 409 outfits, appearance references, comics and Silken Flow."
+        },
+        {
+          "plugin": "phone",
+          "text": "Phone updated from 1.42.0 to 1.45.8: Telegram with a channel directory, Live Activities, and CHAR/NPC initiative after public events. Improved photo recognition and image generation, fixed NovelAI photos in Twitter, and added retries for failed pictures."
+        },
+        {
+          "plugin": "reproductive-system",
+          "text": "Reproductive System updated from 4.0.0 to 4.2.2: redesigned cycle, pregnancy and family views, better recovery of events from RP history, and bundled pink pregnancy-stage illustrations that do not require network downloads."
+        }
+      ]
+    },
+    "zh": {
+      "title": "新增 Scene 与两项重大更新",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "新增 Scene 2.15.19，使用 NovelAI、NanoBanana 和 Tensor.Art 为角色扮演生成插图。包括 409 套服装的共享衣橱、外貌参考图、漫画和 Silken Flow。"
+        },
+        {
+          "plugin": "phone",
+          "text": "Phone 从 1.42.0 更新至 1.45.8：新增带频道目录的 Telegram、实时活动，以及 CHAR/NPC 在公开事件后的主动联系。改进照片识别与图像生成，修复 Twitter 的 NovelAI 照片，并支持重试失败图片。"
+        },
+        {
+          "plugin": "reproductive-system",
+          "text": "Reproductive System 从 4.0.0 更新至 4.2.2：重新设计周期、怀孕和家庭界面，改进从 RP 历史恢复事件，并内置无需网络下载的粉色孕期阶段插图。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-11-21",
     "ru": {
       "title": "Новые плагины и актуальные обновления",

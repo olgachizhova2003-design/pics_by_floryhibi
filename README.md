@@ -8,7 +8,7 @@
 
 | Папка или файл | Содержимое |
 | --- | --- |
-| [downloads/plugins](downloads/plugins) | 14 актуальных плагинов `.tpg` с авторскими названиями, эмодзи и подписью `@floryhibi` |
+| [downloads/plugins](downloads/plugins) | 15 актуальных плагинов `.tpg` с авторскими названиями, эмодзи и подписью `@floryhibi` |
 | [downloads/presets](downloads/presets) | Пресеты и архивы регексов, отдельно для Jade Immortal и PeonySet |
 | [downloads/themes](downloads/themes) | Темы `.thm` и архив с набором тем |
 | [assets/previews](assets/previews) | Скриншоты для галерей плагинов и пресетов |
@@ -25,7 +25,7 @@
 
 ## Версии плагинов
 
-Актуальность набора проверена **21 ноября 2026 года**.
+Актуальность набора проверена **4 декабря 2026 года**.
 
 | Плагин | Версия |
 | --- | --- |
@@ -34,14 +34,15 @@
 | Supernatural Codex | 1.7.2 |
 | Facets | 1.3.1 |
 | Scene Director | 2.1.1 |
+| Scene | 2.15.19 |
 | Estate | 1.3.1 |
 | Observer | 2.4.0 |
 | Love Lab | 1.8.1 |
 | Recall | 1.2.2 |
 | Organizer | 1.1.0 |
 | Event Calendar | 1.6.1 |
-| Phone | 1.42.0 |
-| Reproductive System | 4.0.0 |
+| Phone | 1.45.8 |
+| Reproductive System | 4.2.2 |
 | Prompt Debugger | 1.4.1 |
 
 ## Как обновить сайт
