@@ -2,7 +2,7 @@ const siteNews = [
   {
     "date": "2026-12-04",
     "ru": {
-      "title": "Scene и два крупных обновления",
+      "title": "Scene и три обновления плагинов",
       "items": [
         {
           "plugin": "scene",
@@ -15,11 +15,15 @@ const siteNews = [
         {
           "plugin": "reproductive-system",
           "text": "Reproductive System обновлён с 4.0.0 до 4.2.2: новый интерфейс цикла, беременности и семьи, улучшенное восстановление событий из истории RP и встроенные розовые иллюстрации стадий беременности, доступные без загрузки из сети."
+        },
+        {
+          "plugin": "recall",
+          "text": "Recall обновлён до 1.3.0: поиск воспоминаний по ключевым словам или по смыслу, откат памяти после удаления эпизода из лорбука и синхронизация удалённых или заменённых сообщений. Для смыслового режима нужны embedding-модель и индекс лорбука в Tavo."
         }
       ]
     },
     "en": {
-      "title": "Scene and two major updates",
+      "title": "Scene and three plugin updates",
       "items": [
         {
           "plugin": "scene",
@@ -32,11 +36,15 @@ const siteNews = [
         {
           "plugin": "reproductive-system",
           "text": "Reproductive System updated from 4.0.0 to 4.2.2: redesigned cycle, pregnancy and family views, better recovery of events from RP history, and bundled pink pregnancy-stage illustrations that do not require network downloads."
+        },
+        {
+          "plugin": "recall",
+          "text": "Recall updated to 1.3.0: keyword or semantic memory retrieval, memory rewind after deleting a lorebook episode, and synchronization of deleted or replaced messages. Semantic mode requires an embedding model and a lorebook index in Tavo."
         }
       ]
     },
     "zh": {
-      "title": "新增 Scene 与两项重大更新",
+      "title": "新增 Scene 与三项插件更新",
       "items": [
         {
           "plugin": "scene",
@@ -49,6 +57,10 @@ const siteNews = [
         {
           "plugin": "reproductive-system",
           "text": "Reproductive System 从 4.0.0 更新至 4.2.2：重新设计周期、怀孕和家庭界面，改进从 RP 历史恢复事件，并内置无需网络下载的粉色孕期阶段插图。"
+        },
+        {
+          "plugin": "recall",
+          "text": "Recall 更新至 1.3.0：支持关键词或语义记忆检索、删除世界书片段后回退记忆，以及同步删除或替换的消息。语义模式需要在 Tavo 配置嵌入模型并建立世界书索引。"
         }
       ]
     }

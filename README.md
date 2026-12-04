@@ -38,7 +38,7 @@
 | Estate | 1.3.1 |
 | Observer | 2.4.0 |
 | Love Lab | 1.8.1 |
-| Recall | 1.2.2 |
+| Recall | 1.3.0 |
 | Organizer | 1.1.0 |
 | Event Calendar | 1.6.1 |
 | Phone | 1.45.8 |
