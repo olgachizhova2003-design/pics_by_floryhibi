@@ -15,6 +15,7 @@ ru:{
   ],
   plTitle:"Плагины",plLead:"Расширения, добавляющие новые механики в чат.",
   plugins:[
+    {"n": "Spotlight", "d": "Карьера знаменитости внутри ролевой: музыка, песни и альбомы, концерты, кино, игры, стримы и мода. Фан-клуб, пресса After Hours, слухи, соперники, награды и репутация развиваются вместе с историей. Адаптивная память передаёт модели сведения о карьере, нужные тексты песен и публичные диалоги. Есть светлая и тёмная темы, три языка, резервные копии и подключение модели Tavo или собственного API. Требуется TavoAI 1.9.0 или новее. Все события, доходы и показатели относятся к вымышленному миру ролевой.", "t": ["Карьера", "Живой мир"], "img": "assets/spotlight.webp", "f": "spotlight.tpg"},
     {"n": "Scene — иллюстрации", "d": "Иллюстрации к ответам персонажей прямо в TavoAI: ручная и автоматическая генерация с NovelAI, NanoBanana и Tensor.Art. Общий гардероб из 409 нарядов связывает одежду в ролевой и на изображениях. Есть референсы внешности, шесть встроенных шаблонов с предпросмотром, включая комикс и Silken Flow, собственные стили и галерея. Требуются TavoAI 1.9.0+, Advanced Rendering и настроенный провайдер изображений. Генерация может оплачиваться отдельно у выбранного сервиса.", "t": ["Иллюстрации", "Гардероб"], "credit": "Создано @floryhibi. Благодарность múrx (@murxaibot) за описания нарядов и разрешение на их размещение.", "img": "assets/scene.webp", "f": "scene.tpg", "source": "https://t.me/murxaibot", "sourceLabel": "Telegram"},
     {"n": "Recall", "img": "assets/recall.webp", "f": "recall.tpg", "d": "Память для длинных ролевых историй, включая чаты на 3 000+ сообщений. Recall обрабатывает переписку порциями и сохраняет подтверждённые события, факты и отношения в лорбук. Хроника помогает следить за днями истории, а подробности возвращаются в контекст по ключевым словам. Перед записью можно проверить и отредактировать найденное. В версии 1.3.0 доступны поиск по ключевым словам и смысловой поиск Tavo, откат памяти при удалении эпизода из лорбука и синхронизация после изменения сообщений. Для смыслового режима нужны embedding-модель и индекс лорбука в Tavo.", "t": ["Память", "Лорбук"]},
     {"n": "ProsePolisher", "img": "assets/prosepolisher.webp", "f": "prosepolisher.tpg", "d": "Локально находит повторяющиеся обороты в ответах персонажей и показывает частоту повторений. Служебные теги, статусы, промпты картинок и HTML-оформление пропускаются. Есть автоанализ, исключения, усиленные фразы и экспорт JSON. Можно включить подсказку модели избегать найденных повторов. Требуется Advanced Rendering в TavoAI.", "t": ["Текст", "Анализ"], "credit": "Original by NemoVonNirgend; modifications by Karelian / unkarelian. TavoAI port by @floryhibi. GPL-3.0.", "source": "https://github.com/unkarelian/ProsePolisher"},
@@ -23,7 +24,7 @@ ru:{
     {n:"Любовная лаборатория",img:"assets/images/lovelab.jpg",f:"love-lab.tpg",d:"Маленькая лаборатория вашей связи: совместимость, динамика отношений и скрытые стороны истории. Нумерология, матрица судьбы, астрология и таро — всё в одной панели.",t:["Отношения"]},
     {n:"Наблюдатель",img:"assets/images/observer.jpg",f:"observer.tpg",d:"Сторонний мета-комментатор RP: короткие реплики с анимированным аватаром, который никогда не вмешивается в историю. Три режима — Детектив ищет противоречия, Подружка-скептик ехидничает на твоей стороне, Зритель эмоционально реагирует.",t:["Память","Комментатор"]},
     {n:"Репродуктивная система",img:"assets/images/reproductive.jpg",f:"reproductive-system.tpg",d:"Подробный трекер цикла и беременности для ролевых: фазы цикла с календарём, зачатие через dice-roll с учётом контрацепции, сроки от 4 до 100 недель, осложнения и роды. Рождённые дети попадают в семейный модуль с именем, характером и внешностью. В версии 4.2.2 — обновлённые сводки цикла, беременности и семьи, восстановление событий из истории RP и встроенные иллюстрации стадий беременности.",t:["Симуляция"]},
-    {n:"Supernatural Codex",img:"assets/images/supernatural.jpg",f:"supernatural-codex.tpg",d:"Живой гримуар сверхъестественных существ: энциклопедия, профиль персонажа, способности, слабости, наследия и летопись. Сканирует карточку персонажа и автоматически распознаёт существ прямо в RP.",t:["Лор","Фэнтези"]},
+    {n:"Supernatural Codex",img:"assets/images/supernatural.jpg",f:"supernatural-codex.tpg",d:"Живой гримуар сверхъестественных существ: энциклопедия, профиль персонажа, способности, слабости, наследия и летопись. Сканирует карточку персонажа и автоматически распознаёт существ прямо в RP. Версия 2.2.0 улучшает кнопки разделов, читаемость стоимости способностей и отступы на мобильных. Анкету можно разбирать с помощью текущей модели чата.",t:["Лор","Фэнтези"]},
     {n:"Organizer",img:"assets/images/organizer.png",f:"organizer.tpg",d:"Файловый менеджер для библиотеки Tavo: папки любой вложенности, цветные метки, иконки, теги, избранное, связи, умные папки и поиск — без переименования и копирования оригиналов.",t:["Организация","Библиотека"]},
     {n:"Phone",img:"assets/images/phone.jpg",f:"phone.tpg",d:"Полноценный айфон внутри ролевой: переписка и звонки с персонажем, Instagram, Твиттер, Дискорд, стримы, банк с Apple Pay, магазин, музыка под сцену и игры против персонажа. Всё, что ты делаешь в телефоне, узнаёт ИИ. Теперь также с Live Activities, обновлённым Telegram и инициативой знакомых CHAR/NPC после публичных событий.",t:["Смартфон","Соцсети"]},
     {n:"Prompt Debugger",img:"assets/images/prompt-debugger.jpg",f:"prompt-debugger.tpg",d:"Показывает, сколько токенов тратит каждая генерация и из чего состоит промпт: пресет, карточка, персона, сработавшие записи лорбуков, история чата и ответ модели. Заполнение контекста, стоимость по вашим ценам, итоги за чат и кнопка «Оценить сейчас» до отправки.",t:["Токены","Отладка"]},
@@ -63,6 +64,7 @@ en:{
   ],
   plTitle:"Plugins",plLead:"Extensions that add new mechanics to your chats.",
   plugins:[
+    {"n": "Spotlight", "d": "A celebrity career inside your roleplay: music, songs and albums, concerts, film, gaming, streams and fashion. Your fan club, After Hours press, rumors, rivals, awards and reputation develop with the story. Adaptive memory supplies the model with career information, relevant lyrics and public conversations. Includes light and dark themes, three languages, backups and Tavo or custom API models. Requires TavoAI 1.9.0 or later. All events, revenue and statistics belong to the fictional roleplay world.", "t": ["Career", "Living world"], "img": "assets/spotlight.webp", "f": "spotlight.tpg"},
     {"n": "Scene — illustrations", "d": "Create illustrations for character replies inside TavoAI, manually or automatically, with NovelAI, NanoBanana and Tensor.Art. A shared wardrobe of 409 outfits connects clothing in your roleplay and generated images. Includes appearance references, six built-in templates with previews, including comics and Silken Flow, custom styles and a gallery. Requires TavoAI 1.9.0+, Advanced Rendering and a configured image provider. Your chosen provider may charge for generation.", "t": ["Illustrations", "Wardrobe"], "credit": "Created by @floryhibi. Thanks to múrx (@murxaibot) for the outfit descriptions and permission to include them.", "img": "assets/scene.webp", "f": "scene.tpg", "source": "https://t.me/murxaibot", "sourceLabel": "Telegram"},
     {"n": "Recall", "img": "assets/recall.webp", "f": "recall.tpg", "d": "Memory for long roleplay stories, including chats with 3,000+ messages. Recall processes conversations in batches and saves verified events, facts, and relationships to a lorebook. A chronicle tracks story days, while detailed memories are retrieved by keywords. You can review and edit the findings before saving them. Version 1.3.0 supports keyword matching and Tavo semantic retrieval, memory rewind when a lorebook episode is deleted, and synchronization after messages change. Semantic mode requires an embedding model and a lorebook index in Tavo.", "t": ["Memory", "Lorebook"]},
     {"n": "ProsePolisher", "img": "assets/prosepolisher.webp", "f": "prosepolisher.tpg", "d": "Finds repeated phrases in character replies locally and shows their frequency. Service tags, status blocks, image prompts, and HTML formatting are skipped. Includes automatic analysis, exceptions, weighted phrases, and JSON export. An optional prompt hint helps the model avoid detected repetitions. Requires Advanced Rendering in TavoAI.", "t": ["Text", "Analysis"], "credit": "Original by NemoVonNirgend; modifications by Karelian / unkarelian. TavoAI port by @floryhibi. GPL-3.0.", "source": "https://github.com/unkarelian/ProsePolisher"},
@@ -71,7 +73,7 @@ en:{
     {n:"Love Lab",img:"assets/images/lovelab.jpg",f:"love-lab.tpg",d:"A little laboratory of your bond: compatibility, relationship dynamics and hidden sides of your story. Numerology, destiny matrix, astrology and tarot — all in one panel.",t:["Relations"]},
     {n:"Observer",img:"assets/images/observer.jpg",f:"observer.tpg",d:"A third-party meta-commentator for your RP: short remarks with an animated avatar that never interferes with the story. Three modes — Detective hunts contradictions, Skeptical Girlfriend snarks on your side, Spectator reacts emotionally.",t:["Memory","Commentator"]},
     {n:"Reproductive System",img:"assets/images/reproductive.jpg",f:"reproductive-system.tpg",d:"A detailed cycle and pregnancy tracker for roleplay: cycle phases with a calendar, dice-roll conception with contraception, 4–100 week terms, complications and childbirth. Born children go to the family module with name, personality and appearance. Version 4.2.2 adds redesigned cycle, pregnancy and family overviews, recovery of events from RP history, and bundled pregnancy-stage illustrations.",t:["Simulation"]},
-    {n:"Supernatural Codex",img:"assets/images/supernatural.jpg",f:"supernatural-codex.tpg",d:"A living grimoire of supernatural beings: encyclopedia, character profile, abilities, weaknesses, legacies and chronicle. Scans the character card and auto-detects creatures right in the RP.",t:["Lore","Fantasy"]},
+    {n:"Supernatural Codex",img:"assets/images/supernatural.jpg",f:"supernatural-codex.tpg",d:"A living grimoire of supernatural beings: encyclopedia, character profile, abilities, weaknesses, legacies and chronicle. Scans the character card and auto-detects creatures right in the RP. Version 2.2.0 refines section buttons, ability-price readability and mobile spacing. Profiles can be parsed using the current chat model.",t:["Lore","Fantasy"]},
     {n:"Organizer",img:"assets/images/organizer.png",f:"organizer.tpg",d:"A file manager for your Tavo library: nested folders, colour labels, icons, tags, favourites, links, smart folders and search — without renaming or copying the originals.",t:["Organization","Library"]},
     {n:"Phone",img:"assets/images/phone.jpg",f:"phone.tpg",d:"A full iPhone inside your roleplay: texting and calls with your character, Instagram, Twitter, Discord, live streams, a bank with Apple Pay, a shop, music picked for the scene and games against your character. Everything you do on the phone, the AI knows. Now also includes Live Activities, a redesigned Telegram, and initiative from familiar CHAR/NPC contacts after public events.",t:["Smartphone","Social"]},
     {n:"Prompt Debugger",img:"assets/images/prompt-debugger.jpg",f:"prompt-debugger.tpg",d:"Shows how many tokens every generation spends and what the prompt is made of: preset, card, persona, triggered lorebook entries, chat history and the model reply. Context fill, cost at your prices, per-chat totals and an “Estimate now” button before you send.",t:["Tokens","Debugging"]},
@@ -110,6 +112,7 @@ zh:{
   ],
   plTitle:"插件",plLead:"为聊天添加新机制的扩展。",
   plugins:[
+    {"n": "Spotlight", "d": "在角色扮演中经营名人事业：音乐、歌曲、专辑、演唱会、电影、游戏、直播和时尚。粉丝俱乐部、After Hours 媒体、传闻、对手、奖项与声誉随故事发展。自适应记忆向模型提供事业资料、相关歌词和公开对话。支持浅色与深色主题、三种语言、备份，以及 Tavo 模型或自定义 API。需要 TavoAI 1.9.0 或更新版本。所有事件、收入与数据均属于虚构的角色扮演世界。", "t": ["事业", "动态世界"], "img": "assets/spotlight.webp", "f": "spotlight.tpg"},
     {"n": "Scene — 场景插图", "d": "在 TavoAI 内为角色回复手动或自动生成插图，支持 NovelAI、NanoBanana 和 Tensor.Art。包含 409 套服装的共享衣橱，让角色扮演与生成图片中的穿搭保持关联。支持外貌参考图、六套带预览的内置模板（包括漫画和 Silken Flow）、自定义风格及图库。需要 TavoAI 1.9.0 或更新版本、Advanced Rendering 和已配置的图像服务。生成可能由所选服务另行收费。", "t": ["插图", "衣橱"], "credit": "由 @floryhibi 创作。感谢 múrx (@murxaibot) 提供服装描述并授权收录。", "img": "assets/scene.webp", "f": "scene.tpg", "source": "https://t.me/murxaibot", "sourceLabel": "Telegram"},
     {"n": "Recall", "img": "assets/recall.webp", "f": "recall.tpg", "d": "适合长篇角色扮演故事的记忆工具，支持 3,000 条以上消息的聊天。Recall 分批处理对话，将已核实的事件、事实和关系保存到世界书。纪事记录故事天数，详细记忆通过关键词触发。保存前可以检查和编辑提取结果。 1.3.0 支持关键词匹配与 Tavo 语义检索、删除世界书片段时回退记忆，以及消息变更后的同步。语义模式需要在 Tavo 配置嵌入模型并建立世界书索引。", "t": ["记忆", "世界书"]},
     {"n": "ProsePolisher", "img": "assets/prosepolisher.webp", "f": "prosepolisher.tpg", "d": "在本地查找角色回复中反复出现的词句并显示次数，跳过功能标签、状态栏、图片提示词和 HTML 格式。支持自动分析、例外词、加权短语和 JSON 导出。可选择向模型提供提示以减少已发现的重复。需要启用 TavoAI 的 Advanced Rendering。", "t": ["文本", "分析"], "credit": "Original by NemoVonNirgend; modifications by Karelian / unkarelian. TavoAI port by @floryhibi. GPL-3.0.", "source": "https://github.com/unkarelian/ProsePolisher"},
@@ -118,7 +121,7 @@ zh:{
     {n:"恋爱实验室",img:"assets/images/lovelab.jpg",f:"love-lab.tpg",d:"探索你们羁绊的小实验室：契合度、关系动态与故事的隐藏面。数字命理、命运矩阵、占星与塔罗，尽在一个面板中。",t:["关系"]},
     {n:"观察者",img:"assets/images/observer.jpg",f:"observer.tpg",d:"RP 的第三方元评论者：带动画头像的短评，绝不干预故事。三种模式——侦探寻找矛盾、毒舌闺蜜站在你这边、观众情绪化反应。",t:["记忆","评论"]},
     {n:"繁衍系统",img:"assets/images/reproductive.jpg",f:"reproductive-system.tpg",d:"详细的经期与怀孕追踪器：周期阶段与日历、考虑避孕措施的掷骰受孕机制、4–100 周孕期、并发症与分娩。出生的孩子自动进入家庭模块，可设置姓名、性格与外貌。 4.2.2 版本重新设计周期、怀孕与家庭概览，支持从 RP 历史恢复事件，并内置孕期阶段插图。",t:["模拟"]},
-    {n:"Supernatural Codex",img:"assets/images/supernatural.jpg",f:"supernatural-codex.tpg",d:"超自然生物的活体魔典：百科全书、角色档案、能力、弱点、传承与编年史。可扫描角色卡并在 RP 中自动识别生物。",t:["设定","奇幻"]},
+    {n:"Supernatural Codex",img:"assets/images/supernatural.jpg",f:"supernatural-codex.tpg",d:"超自然生物的活体魔典：百科全书、角色档案、能力、弱点、传承与编年史。可扫描角色卡并在 RP 中自动识别生物。 2.2.0 优化章节按钮、能力价格的可读性及移动端间距，并支持通过当前聊天模型解析档案。",t:["设定","奇幻"]},
     {n:"Organizer",img:"assets/images/organizer.png",f:"organizer.tpg",d:"Tavo 资料库的文件管理器：任意嵌套文件夹、颜色标记、图标、标签、收藏、关联、智能文件夹和搜索——不会重命名或复制原始对象。",t:["整理","资料库"]},
     {n:"Phone",img:"assets/images/phone.jpg",f:"phone.tpg",d:"角色扮演中的完整 iPhone：与角色发消息和通话、Instagram、Twitter、Discord、直播、支持 Apple Pay 的银行、商店、按场景推荐的音乐，以及与角色对战的游戏。你在手机上做的一切，AI 都会知道。 现还支持实时活动、重新设计的 Telegram，以及熟悉的 CHAR/NPC 在公开事件后的主动联系。",t:["智能手机","社交"]},
     {n:"Prompt Debugger",img:"assets/images/prompt-debugger.jpg",f:"prompt-debugger.tpg",d:"显示每次生成消耗多少 token，以及提示词由哪些部分组成：预设、角色卡、人设、触发的世界书条目、聊天记录和模型回复。上下文占用、按您的价格计算费用、聊天累计，以及发送前的“立即估算”按钮。",t:["Token","调试"]},
@@ -153,8 +156,8 @@ const pluginDownloads = {
     "version": "1.0.0"
   },
   "supernatural-codex.tpg": {
-    "file": "Supernatural Codex by @floryhibi.tpg",
-    "version": "1.7.2"
+    "file": "Supernatural-Codex by @floryhibi.tpg",
+    "version": "2.2.0"
   },
   "facets.tpg": {
     "file": "🎨 Facets by @floryhibi.tpg",
@@ -190,7 +193,7 @@ const pluginDownloads = {
   },
   "phone.tpg": {
     "file": "📱 Phone by @floryhibi.tpg",
-    "version": "1.45.8"
+    "version": "1.46.3"
   },
   "reproductive-system.tpg": {
     "file": "🤰 Reproductive System by @floryhibi.tpg",
@@ -202,6 +205,10 @@ const pluginDownloads = {
   },
   "scene.tpg": {
     "file": "🎬 FloryhibiScene.tpg",
-    "version": "2.15.19"
+    "version": "2.15.20"
+  },
+  "spotlight.tpg": {
+    "file": "Spotlight by @floryhibi.tpg",
+    "version": "3.0.0"
   }
 };

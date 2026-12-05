@@ -1,4 +1,21 @@
 const previewImages = {
+  "spotlight": {
+    "ru": [
+      "spotlight-ru-home.webp",
+      "spotlight-ru-industry.webp",
+      "spotlight-ru-fans.webp"
+    ],
+    "en": [
+      "spotlight-en-home.webp",
+      "spotlight-en-industry.webp",
+      "spotlight-en-fans.webp"
+    ],
+    "zh": [
+      "spotlight-zh-home.webp",
+      "spotlight-zh-industry.webp",
+      "spotlight-zh-fans.webp"
+    ]
+  },
   "scene": {
     "ru": [
       "scene-ru-create.webp",
@@ -286,19 +303,19 @@ const previewImages = {
   },
   "supernatural-codex": {
     "en": [
-      "supernatural-codex-en.webp",
-      "supernatural-codex-en-screen2.webp",
-      "supernatural-codex-en-screen3.webp"
+      "supernatural-codex-en-cover.webp",
+      "supernatural-codex-en-contents.webp",
+      "supernatural-codex-en-profile.webp"
     ],
     "ru": [
-      "supernatural-codex-ru.webp",
-      "supernatural-codex-ru-screen2.webp",
-      "supernatural-codex-ru-screen3.webp"
+      "supernatural-codex-ru-cover.webp",
+      "supernatural-codex-ru-contents.webp",
+      "supernatural-codex-ru-profile.webp"
     ],
     "zh": [
-      "supernatural-codex-zh.webp",
-      "supernatural-codex-zh-screen2.webp",
-      "supernatural-codex-zh-screen3.webp"
+      "supernatural-codex-zh-cover.webp",
+      "supernatural-codex-zh-contents.webp",
+      "supernatural-codex-zh-profile.webp"
     ]
   }
 };

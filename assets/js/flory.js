@@ -50,6 +50,7 @@ const ui = {
 };
 
 const order = {
+  spotlight: 1,
   scene: 3,
   recall: 1, prosepolisher: 3,
   phone: 1, "scene-director": 1, "event-calendar": 1, "persona-atelier": 2, organizer: 3,
@@ -58,6 +59,7 @@ const order = {
 };
 let selectedPlugin = "phone";
 const summaries = {
+  spotlight: ["Карьера, фанаты и репутация в живом мире ролевой.", "A career, fans and reputation in a living roleplay world.", "在动态角色扮演世界中发展事业、粉丝与声誉。"],
   scene: ["Иллюстрации к ролевой и общий гардероб из 409 нарядов.", "Roleplay illustrations and a shared wardrobe of 409 outfits.", "角色扮演插图与包含 409 套服装的共享衣橱。"],
   recall: ["Память и хроника для ролевых чатов на 3 000+ сообщений.", "Memory and a chronicle for roleplay chats with 3,000+ messages.", "为 3,000 条以上消息的角色扮演聊天记录记忆和纪事。"],
   prosepolisher: ["Повторы в ответах персонажей: поиск, автоанализ и исключения.", "Find repeated phrases, analyze new replies, and manage exceptions.", "查找角色回复中的重复词句，自动分析并设置例外。"],
@@ -101,6 +103,7 @@ function downloadLink(file, label) {
 
 // Dates are first appearances in the site repository. Likes are from the Tavo Hub snapshot on 2026-11-13.
 const pluginDates = {
+  spotlight: "2026-12-05",
   scene: "2026-12-04",
   recall: "2026-11-21", prosepolisher: "2026-11-21",
   phone: "2026-10-08", "scene-director": "2026-10-30", "event-calendar": "2026-10-22",
@@ -122,7 +125,7 @@ let sortMode = "new";
 function pluginBadges(id) {
   const badges = pluginLabels[lang].badges;
   const names = [];
-  if (["scene", "recall", "prosepolisher"].includes(id)) names.push(badges[0]);
+  if (["spotlight", "scene", "recall", "prosepolisher"].includes(id)) names.push(badges[0]);
   if (pluginLikes[id] >= 39) names.push(badges[1]);
   if (["scene-director", "event-calendar", "persona-atelier", "facets", "estate", "recall"].includes(id)) names.push(badges[2]);
   if (id !== "love-lab") names.push(badges[3]);
@@ -344,6 +347,12 @@ const detailText = {
 };
 
 const previewCaptions = {
+  "supernatural-codex-cover": ["Обложка кодекса", "Codex cover", "法典封面"],
+  "supernatural-codex-contents": ["Энциклопедия существ", "Creature encyclopedia", "生物百科"],
+  "supernatural-codex-profile": ["Анкета существа", "Creature profile", "生物档案"],
+  "spotlight-home": ["Панель карьеры", "Career dashboard", "事业面板"],
+  "spotlight-industry": ["Индустрии и проекты", "Industries and projects", "行业与项目"],
+  "spotlight-fans": ["Фан-клуб", "Fan club", "粉丝俱乐部"],
   "reproductive-system-cycle": ["Сводка цикла", "Cycle overview", "周期概览"],
   "reproductive-system-pregnancy": ["Беременность и срок", "Pregnancy timeline", "孕期进度"],
   "reproductive-system-family": ["Семья", "Family", "家庭"],

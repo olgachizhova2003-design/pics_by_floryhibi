@@ -8,7 +8,7 @@
 
 | Папка или файл | Содержимое |
 | --- | --- |
-| [downloads/plugins](downloads/plugins) | 15 актуальных плагинов `.tpg` с авторскими названиями, эмодзи и подписью `@floryhibi` |
+| [downloads/plugins](downloads/plugins) | 16 актуальных плагинов `.tpg` с авторскими названиями, эмодзи и подписью `@floryhibi` |
 | [downloads/presets](downloads/presets) | Пресеты и архивы регексов, отдельно для Jade Immortal и PeonySet |
 | [downloads/themes](downloads/themes) | Темы `.thm` и архив с набором тем |
 | [assets/previews](assets/previews) | Скриншоты для галерей плагинов и пресетов |
@@ -25,23 +25,24 @@
 
 ## Версии плагинов
 
-Актуальность набора проверена **4 декабря 2026 года**.
+Актуальность набора проверена **5 декабря 2026 года**.
 
 | Плагин | Версия |
 | --- | --- |
 | Persona Atelier | 1.5.0 |
 | ProsePolisher | 1.0.0 |
-| Supernatural Codex | 1.7.2 |
+| Supernatural Codex | 2.2.0 |
 | Facets | 1.3.1 |
 | Scene Director | 2.1.1 |
-| Scene | 2.15.19 |
+| Scene | 2.15.20 |
+| Spotlight | 3.0.0 |
 | Estate | 1.3.1 |
 | Observer | 2.4.0 |
 | Love Lab | 1.8.1 |
 | Recall | 1.3.0 |
 | Organizer | 1.1.0 |
 | Event Calendar | 1.6.1 |
-| Phone | 1.45.8 |
+| Phone | 1.46.3 |
 | Reproductive System | 4.2.2 |
 | Prompt Debugger | 1.4.1 |
 

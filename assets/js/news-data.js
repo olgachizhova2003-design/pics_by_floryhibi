@@ -1,5 +1,71 @@
 const siteNews = [
   {
+    "date": "2026-12-05",
+    "ru": {
+      "title": "Spotlight и обновления плагинов",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "Новый Spotlight 3.0.0 — карьера в мире ролевой: музыка, кино, игры, стримы и мода. Фан-клуб, пресса, репутация и адаптивная память развиваются вместе с историей."
+        },
+        {
+          "plugin": "phone",
+          "text": "Phone обновлён до 1.46.3: две проверяемые локальные копии сохранений, восстановление более новой версии, проверка записи, защита от устаревших экземпляров и немедленное сохранение публикаций."
+        },
+        {
+          "plugin": "supernatural-codex",
+          "text": "Supernatural Codex обновлён до 2.2.0: доработаны кнопки разделов, исправлено наложение значка на цену способностей и улучшены мобильные отступы. Добавлен умный разбор анкеты через текущую модель чата."
+        },
+        {
+          "plugin": "scene",
+          "text": "Scene обновлён до 2.15.20: в комиксах NovelAI реплики сохраняются в описании речевого облачка с указанием говорящего и повторяются в конечном блоке Text:. Поддерживаются прямые кавычки и «ёлочки»."
+        }
+      ]
+    },
+    "en": {
+      "title": "Spotlight and plugin updates",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "New Spotlight 3.0.0 — a career in your roleplay world: music, film, gaming, streams and fashion. The fan club, press, reputation and adaptive memory develop with your story."
+        },
+        {
+          "plugin": "phone",
+          "text": "Phone updated to 1.46.3: two verified local save copies, recovery of the newer version, write verification, protection against stale instances and immediate saving of publications."
+        },
+        {
+          "plugin": "supernatural-codex",
+          "text": "Supernatural Codex updated to 2.2.0: refined section buttons, fixed icons overlapping ability prices and improved mobile spacing. Added smart profile parsing through the current chat model."
+        },
+        {
+          "plugin": "scene",
+          "text": "Scene updated to 2.15.20: NovelAI comic dialogue is preserved in speech-bubble descriptions with the speaker identified and repeated in the final Text: block. Supports straight and guillemet quotation marks."
+        }
+      ]
+    },
+    "zh": {
+      "title": "新增 Spotlight 与插件更新",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "新增 Spotlight 3.0.0，在角色扮演世界中发展音乐、电影、游戏、直播与时尚事业。粉丝俱乐部、媒体、声誉和自适应记忆随故事发展。"
+        },
+        {
+          "plugin": "phone",
+          "text": "Phone 更新至 1.46.3：两份经过验证的本地存档、恢复较新版本、写入校验、防止旧实例覆盖，以及即时保存发布内容。"
+        },
+        {
+          "plugin": "supernatural-codex",
+          "text": "Supernatural Codex 更新至 2.2.0：优化章节按钮，修复图标遮挡能力价格，并改善移动端间距。新增通过当前聊天模型智能解析档案。"
+        },
+        {
+          "plugin": "scene",
+          "text": "Scene 更新至 2.15.20：NovelAI 漫画台词保留在标明说话者的对话气泡描述中，并在末尾 Text: 块重复。支持直引号与法式引号。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-04",
     "ru": {
       "title": "Scene и три обновления плагинов",
