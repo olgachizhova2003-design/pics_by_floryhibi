@@ -1,6 +1,7 @@
 const ui = {
   ru: {
-    newsTitle: "Что нового", newsLead: "Новые плагины, обновления и другие новости сайта.",
+    newsTitle: "Что нового", newsLead: "Последнее обновление и история новостей сайта.",
+    newsNewer: "Свежее", newsOlder: "Раньше", newsHistory: "История обновлений", newsCarousel: "карусель", newsPosition: "Обновление {current} из {total}",
     skip: "К каталогу", language: "Язык", guide: "Гайд", start: "Гайд по TavoAI",
     hero: "Плагины для историй, в которых хочется остаться.",
     intro: "Телефон внутри ролевой, календарь событий, инструменты для персонажей и мира. Всё, что я создаю для TavoAI, в одном месте.",
@@ -16,7 +17,8 @@ const ui = {
     presetFile: "Пресет (.json)", regexFile: "Регексы", artRegex: "Регексы с картинками", textRegex: "Текстовые регексы"
   },
   en: {
-    newsTitle: "What’s new", newsLead: "New plugins, updates, and other site news.",
+    newsTitle: "What’s new", newsLead: "The latest update and earlier site news.",
+    newsNewer: "Newer", newsOlder: "Older", newsHistory: "Update history", newsCarousel: "carousel", newsPosition: "Update {current} of {total}",
     skip: "Skip to plugins", language: "Language", guide: "Guide", start: "TavoAI guide",
     hero: "Plugins for stories you want to stay in.",
     intro: "An in-story phone, an event calendar, and tools for your characters and worlds. Everything I make for TavoAI, in one place.",
@@ -32,7 +34,8 @@ const ui = {
     presetFile: "Preset (.json)", regexFile: "Regex", artRegex: "Regex with images", textRegex: "Text-only regex"
   },
   zh: {
-    newsTitle: "最新动态", newsLead: "新插件、更新与网站消息。",
+    newsTitle: "最新动态", newsLead: "最新更新与网站历史消息。",
+    newsNewer: "较新", newsOlder: "更早", newsHistory: "更新历史", newsCarousel: "轮播", newsPosition: "第 {current} 项，共 {total} 项更新",
     skip: "跳到插件列表", language: "语言", guide: "指南", start: "TavoAI 指南",
     hero: "为让人流连的故事而做的插件。",
     intro: "剧情内手机、事件日历，以及角色与世界设定工具。我的 TavoAI 作品都在这里。",
@@ -255,41 +258,104 @@ function renderStyles() {
     </article>`).join("");
 }
 
-function renderNews() {
+let newsIndex = 0;
+let newsSuppressClickUntil = 0;
+
+function renderNews(direction = 0) {
   const entries = [...siteNews].sort((a, b) => b.date.localeCompare(a.date));
-  const fragment = document.createDocumentFragment();
-  for (const entry of entries) {
-    const row = document.createElement("li");
-    const article = document.createElement("article");
-    article.className = "news-entry";
-    const date = document.createElement("time");
-    date.dateTime = entry.date;
-    date.textContent = entry.date.split("-").reverse().join("/");
-    const body = document.createElement("div");
-    const heading = document.createElement("h3");
-    const copy = entry[lang];
-    heading.textContent = copy.title;
-    const items = document.createElement("ul");
-    for (const update of copy.items) {
-      const item = document.createElement("li");
-      const link = document.createElement(update.plugin ? "a" : "span");
-      if (update.plugin) {
-        link.href = "#plugins";
-        link.dataset.newsPlugin = update.plugin;
-      }
-      link.textContent = update.text;
-      item.append(link);
-      items.append(item);
+  const words = ui[lang];
+  newsIndex = Math.max(0, Math.min(newsIndex, entries.length - 1));
+  $("#news-controls").hidden = entries.length < 2;
+  $("#news-viewport").setAttribute("aria-roledescription", words.newsCarousel);
+  $("#news-dots").setAttribute("aria-label", words.newsHistory);
+  if (!entries.length) { $("#news-list").replaceChildren(); return; }
+  const entry = entries[newsIndex];
+  const row = document.createElement("li");
+  const article = document.createElement("article");
+  article.className = "news-entry";
+  if (direction) article.classList.add(direction > 0 ? "news-enter-older" : "news-enter-newer");
+  const date = document.createElement("time");
+  date.dateTime = entry.date;
+  date.textContent = entry.date.split("-").reverse().join("/");
+  const body = document.createElement("div");
+  const heading = document.createElement("h3");
+  const copy = entry[lang];
+  heading.textContent = copy.title;
+  const items = document.createElement("ul");
+  for (const update of copy.items) {
+    const item = document.createElement("li");
+    const link = document.createElement(update.plugin ? "a" : "span");
+    if (update.plugin) {
+      link.href = "#plugins";
+      link.dataset.newsPlugin = update.plugin;
     }
-    body.append(heading, items);
-    article.append(date, body);
-    row.append(article);
-    fragment.append(row);
+    link.textContent = update.text;
+    item.append(link);
+    items.append(item);
   }
-  $("#news-list").replaceChildren(fragment);
+  body.append(heading, items);
+  article.append(date, body);
+  row.append(article);
+  $("#news-list").replaceChildren(row);
+  $("#news-newer").disabled = newsIndex === 0;
+  $("#news-older").disabled = newsIndex === entries.length - 1;
+  $("#news-newer").setAttribute("aria-label", words.newsNewer);
+  $("#news-older").setAttribute("aria-label", words.newsOlder);
+  $("#news-position").textContent = `${newsIndex + 1} / ${entries.length}`;
+  $("#news-position").setAttribute("aria-label", words.newsPosition.replace("{current}", newsIndex + 1).replace("{total}", entries.length));
+  $("#news-dots").replaceChildren(...entries.map((item, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.newsSlide = index;
+    button.title = item.date.split("-").reverse().join("/");
+    button.setAttribute("aria-label", button.title);
+    button.setAttribute("aria-current", index === newsIndex ? "true" : "false");
+    return button;
+  }));
 }
 
+function changeNews(index) {
+  const next = Math.max(0, Math.min(index, siteNews.length - 1));
+  if (next === newsIndex) return;
+  const direction = next - newsIndex;
+  newsIndex = next;
+  renderNews(direction);
+}
+
+$("#news-newer").addEventListener("click", () => changeNews(newsIndex - 1));
+$("#news-older").addEventListener("click", () => changeNews(newsIndex + 1));
+$("#news-dots").addEventListener("click", event => {
+  const button = event.target.closest("[data-news-slide]");
+  if (!button) return;
+  const index = Number(button.dataset.newsSlide);
+  changeNews(index);
+  $("#news-dots").querySelector(`[data-news-slide="${index}"]`)?.focus({ preventScroll: true });
+});
+$("#news-viewport").addEventListener("keydown", event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  const index = { ArrowLeft: newsIndex - 1, ArrowRight: newsIndex + 1, Home: 0, End: siteNews.length - 1 }[event.key];
+  if (index === undefined) return;
+  event.preventDefault();
+  changeNews(index);
+});
+let newsTouch = null;
+$("#news-viewport").addEventListener("pointerdown", event => {
+  if (!event.isPrimary || !["touch", "pen"].includes(event.pointerType)) return;
+  newsTouch = { id: event.pointerId, x: event.clientX, y: event.clientY };
+});
+$("#news-viewport").addEventListener("pointercancel", () => { newsTouch = null; });
+$("#news-viewport").addEventListener("pointerup", event => {
+  if (newsTouch?.id !== event.pointerId) return;
+  const dx = event.clientX - newsTouch.x;
+  const dy = event.clientY - newsTouch.y;
+  newsTouch = null;
+  if (Math.abs(dx) < 48 || Math.abs(dx) <= Math.abs(dy) * 1.25) return;
+  newsSuppressClickUntil = performance.now() + 400;
+  changeNews(newsIndex + (dx < 0 ? 1 : -1));
+});
+
 $("#news-list").addEventListener("click", event => {
+  if (performance.now() < newsSuppressClickUntil) { event.preventDefault(); return; }
   const link = event.target.closest("[data-news-plugin]");
   if (!link) return;
   event.preventDefault();

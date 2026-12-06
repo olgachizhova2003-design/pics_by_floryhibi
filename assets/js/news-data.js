@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-06",
+    "ru": {
+      "title": "Supernatural Codex 2.4.1 — цвета видов",
+      "items": [
+        {
+          "plugin": "supernatural-codex",
+          "text": "У каждого вида появился свой цвет интерфейса на чёрной основе: красный у вампира, оранжевый у кицунэ, фиолетовый у ведьмы, циан у русалки и другие сочетания. Акценты применяются к активным кнопкам, вкладкам, шкалам, карточкам, значку книги и служебным окнам."
+        }
+      ]
+    },
+    "en": {
+      "title": "Supernatural Codex 2.4.1 — species accent themes",
+      "items": [
+        {
+          "plugin": "supernatural-codex",
+          "text": "Each species now has its own interface accent on a black base: red for vampires, orange for kitsune, purple for witches, cyan for mermaids and more. Accents apply to active buttons, tabs, meters, cards, the book icon and dialogs."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Supernatural Codex 2.4.1 — 生物专属强调色",
+      "items": [
+        {
+          "plugin": "supernatural-codex",
+          "text": "每种生物现在都在黑色界面上拥有专属强调色：吸血鬼为红色，狐妖为橙色，女巫为紫色，人鱼为青色等。强调色应用于激活按钮、标签、进度条、卡片、书本图标和对话窗口。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-05",
     "ru": {
       "title": "Spotlight и обновления плагинов",
