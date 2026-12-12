@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-12",
+    "ru": {
+      "title": "Event Calendar 2.0.1 — большие расписания без лишнего ожидания",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "Календарь быстрее открывает большие расписания. Дневник, задачи, длинные списки и фото загружаются по мере просмотра. Сокращены фоновые чтения и повторные расчёты; улучшены сохранение черновиков и переключение чатов. Анализ ролевой через ИИ по-прежнему запускается вручную."
+        }
+      ]
+    },
+    "en": {
+      "title": "Event Calendar 2.0.1 — faster large schedules",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "Large schedules open faster. Diary entries, tasks, long lists and photos load as you browse. Fewer background reads and repeated calculations, with improved draft saving and chat switching. AI analysis of the roleplay still runs only when you start it manually."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Event Calendar 2.0.1 — 更流畅的大型日程",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "大型日程打开更快。日记、任务、长列表和照片随浏览逐步加载，减少后台读取和重复计算，并改进草稿保存与聊天切换。角色扮演的 AI 分析仍需手动启动。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-06",
     "ru": {
       "title": "Supernatural Codex 2.4.1 — цвета видов",
