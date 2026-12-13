@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-14",
+    "ru": {
+      "title": "Spotlight 3.0.1 — больше места для песен",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "Длинные текстовые поля, включая подробные описания песен, поддерживают до 100 000 символов. Добавлен счётчик длины; большие вставки больше не обрезаются молча. При ошибке сохранения плагин указывает и раскрывает нужное поле, а введённый текст остаётся в редакторе."
+        }
+      ]
+    },
+    "en": {
+      "title": "Spotlight 3.0.1 — more room for your songs",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "Long-text fields, including detailed song descriptions, support up to 100,000 characters. Character counters have been added, and large pasted text is no longer silently truncated. Save errors identify and reveal the relevant field while keeping your input in the editor."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Spotlight 3.0.1 — 为歌曲留出更多空间",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "长文本字段（包括歌曲的详细描述）支持最多 100,000 字符。新增字符计数，粘贴长文本不再静默截断。保存出错时会指出并展开相关字段，输入内容保留在编辑器中。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-12",
     "ru": {
       "title": "Event Calendar 2.0.1 — большие расписания без лишнего ожидания",
