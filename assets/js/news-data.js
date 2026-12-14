@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-15",
+    "ru": {
+      "title": "Spotlight 3.1.0 — память под текущую сцену",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "Общий лимит памяти теперь учитывает и комментарии; подробности выбираются под текущую сцену, с меньшим числом повторов. Песни подбираются без автоматической загрузки всего каталога, а сохранённые тексты остаются целыми. Добавлены минимальный режим и понятный счётчик символов. Исправления сохранения больших описаний сохранены."
+        }
+      ]
+    },
+    "en": {
+      "title": "Spotlight 3.1.0 — memory for the current scene",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "The shared memory limit now includes comments, with scene-relevant details and fewer duplicates. Songs are selected without automatically loading the entire catalog, while stored lyrics remain complete. Adds a Minimal mode and clear character counts. Keeps the fixes for saving detailed descriptions."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Spotlight 3.1.0 — 贴合当前场景的记忆",
+      "items": [
+        {
+          "plugin": "spotlight",
+          "text": "统一记忆上限现也涵盖评论，按当前场景选择详情并减少重复。智能选择歌曲，不再自动载入完整曲库；保存的歌词保持完整。新增最小模式和清晰的字符统计，并保留长篇描述保存修复。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-14",
     "ru": {
       "title": "Spotlight 3.0.1 — больше места для песен",
