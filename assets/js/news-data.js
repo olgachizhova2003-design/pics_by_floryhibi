@@ -2,8 +2,12 @@ const siteNews = [
   {
     "date": "2026-12-15",
     "ru": {
-      "title": "Spotlight 3.1.0 — память под текущую сцену",
+      "title": "Scene 2.18.1 и Spotlight 3.1.0",
       "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene обновлён до 2.18.1: общая галерея объединяет изображения из чатов и Студии, показывает размеры файлов и позволяет удалять одну, несколько или все картинки вместе с миниатюрами. Новые иллюстрации хранятся без постоянного дублирования в кэше. Старые изображения добавляются автоматически при открытии их чата."
+        },
         {
           "plugin": "spotlight",
           "text": "Общий лимит памяти теперь учитывает и комментарии; подробности выбираются под текущую сцену, с меньшим числом повторов. Песни подбираются без автоматической загрузки всего каталога, а сохранённые тексты остаются целыми. Добавлены минимальный режим и понятный счётчик символов. Исправления сохранения больших описаний сохранены."
@@ -11,8 +15,12 @@ const siteNews = [
       ]
     },
     "en": {
-      "title": "Spotlight 3.1.0 — memory for the current scene",
+      "title": "Scene 2.18.1 and Spotlight 3.1.0",
       "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene updated to 2.18.1: a shared gallery combines chat and Studio images, shows file sizes and lets you delete one, several or all pictures with their thumbnails. New illustrations are stored without a persistent duplicate image cache. Older images are collected automatically when their chat is opened."
+        },
         {
           "plugin": "spotlight",
           "text": "The shared memory limit now includes comments, with scene-relevant details and fewer duplicates. Songs are selected without automatically loading the entire catalog, while stored lyrics remain complete. Adds a Minimal mode and clear character counts. Keeps the fixes for saving detailed descriptions."
@@ -20,8 +28,12 @@ const siteNews = [
       ]
     },
     "zh": {
-      "title": "Spotlight 3.1.0 — 贴合当前场景的记忆",
+      "title": "Scene 2.18.1 与 Spotlight 3.1.0",
       "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene 更新至 2.18.1：共享图库汇集聊天与工作室图片，显示文件大小，支持单选、多选或全选删除图片及其缩略图。新插图不再持久缓存重复图片，打开相应聊天时会自动收集旧图片。"
+        },
         {
           "plugin": "spotlight",
           "text": "统一记忆上限现也涵盖评论，按当前场景选择详情并减少重复。智能选择歌曲，不再自动载入完整曲库；保存的歌词保持完整。新增最小模式和清晰的字符统计，并保留长篇描述保存修复。"
