@@ -25,7 +25,7 @@
 
 ## Версии плагинов
 
-Scene и Spotlight обновлены **15 декабря 2026 года**, Event Calendar — 12 декабря. Остальные версии набора проверены 6 декабря 2026 года.
+Reproductive System обновлён **16 декабря 2026 года**, Scene и Spotlight — 15 декабря, Event Calendar — 12 декабря. Остальные версии набора проверены 6 декабря 2026 года.
 
 | Плагин | Версия |
 | --- | --- |
@@ -43,7 +43,7 @@ Scene и Spotlight обновлены **15 декабря 2026 года**, Event
 | Organizer | 1.1.0 |
 | Event Calendar | 2.0.1 |
 | Phone | 1.46.3 |
-| Reproductive System | 4.2.2 |
+| Reproductive System | 4.2.3 |
 | Prompt Debugger | 1.4.1 |
 
 ## Как обновить сайт

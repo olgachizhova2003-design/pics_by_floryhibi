@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-16",
+    "ru": {
+      "title": "Reproductive System 4.2.3 — семья и игровое время",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "Пропуск месяца учитывает его календарную длину, а игровое время синхронизируется перед ответом и при открытии чата. В «Семье» можно пропустить месяц сразу для всех; изменение возраста в днях пересчитывает дату рождения одного ребёнка. Отметка о лохиях исчезает через игровой месяц, а восстановление цикла показывает оставшиеся дни."
+        }
+      ]
+    },
+    "en": {
+      "title": "Reproductive System 4.2.3 — family and story time",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "Month skips follow calendar month lengths, and story time syncs before a reply and when a chat opens. Skip a month for the whole family, or edit one child’s age in days to recalculate their birth date. The lochia label clears after one story month, and cycle recovery shows the days remaining."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Reproductive System 4.2.3 — 家庭和剧情时间",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "跳过月份时按实际日历月长度推进，回复前及打开聊天时同步剧情时间。可为全家一次跳过一个月，或单独编辑孩子的天数年龄以重新计算出生日期。恶露标记在剧情一个月后消失，并显示周期恢复的剩余天数。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-15",
     "ru": {
       "title": "Scene 2.18.1 и Spotlight 3.1.0",
