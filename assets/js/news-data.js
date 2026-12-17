@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-17",
+    "ru": {
+      "title": "Reproductive System 5.0.0 — семья растёт вместе с сюжетом",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "Модель может передавать из РП события ухода и развития, привычки и страхи ребёнка. Повторный отчёт о том же скачке времени не добавляет ещё один месяц. При удалении недавнего сообщения плагин может откатить связанные дату, возраст, потребности и опыт. Из «Семьи» убраны кнопки ручной перемотки месяца и проверки 20 сообщений; редактор профиля и корректировка опыта доступны по-прежнему."
+        }
+      ]
+    },
+    "en": {
+      "title": "Reproductive System 5.0.0 — family life follows your story",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "The model can report care, development, habits and fears from roleplay. Repeated reports of the same time skip do not add another month. Deleting a recent message can restore its associated date, age, needs and XP. The Family tab no longer has the manual month-skip or 20-message check buttons; profile editing and manual XP adjustment remain available."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Reproductive System 5.0.0 — 家人随剧情一起成长",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "模型可以从角色扮演中记录照护、成长、习惯和害怕的事物。同一次时间跳转的重复报告不会再增加一个月。删除近期消息时，可以恢复相关日期、年龄、需求与经验。家庭页面移除了手动跳月和检查 20 条消息的按钮，仍可编辑档案和手动调整经验。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-16",
     "ru": {
       "title": "Reproductive System 4.2.3 — семья и игровое время",
