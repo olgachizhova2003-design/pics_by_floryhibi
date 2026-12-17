@@ -25,7 +25,7 @@
 
 ## Версии плагинов
 
-Reproductive System обновлён **17 декабря 2026 года**, Scene и Spotlight — 15 декабря, Event Calendar — 12 декабря. Остальные версии набора проверены 6 декабря 2026 года.
+Reproductive System и Scene обновлены **17 декабря 2026 года**, Spotlight — 15 декабря, Event Calendar — 12 декабря. Остальные версии набора проверены 6 декабря 2026 года.
 
 | Плагин | Версия |
 | --- | --- |
@@ -34,7 +34,7 @@ Reproductive System обновлён **17 декабря 2026 года**, Scene 
 | Supernatural Codex | 2.4.1 |
 | Facets | 1.3.1 |
 | Scene Director | 2.1.1 |
-| Scene | 2.18.1 |
+| Scene | 2.20.0 |
 | Spotlight | 3.1.0 |
 | Estate | 1.3.1 |
 | Observer | 2.4.0 |

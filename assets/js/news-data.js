@@ -2,8 +2,12 @@ const siteNews = [
   {
     "date": "2026-12-17",
     "ru": {
-      "title": "Reproductive System 5.0.0 — семья растёт вместе с сюжетом",
+      "title": "Scene 2.20.0 и Reproductive System 5.0.0",
       "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene обновлён до 2.20.0: галерея сортирует изображения по дате и размеру, показывает объём файлов и миниатюр и удаляет связанные копии старого кэша. Исправлен повторный запуск старых заданий автогенерации после возвращения в чат. В Студии — новый кадр по описанию или повторение фото-образца с выбранными персонажами, с отдельным подключением или настройками из чата. После установки полностью перезапусти Tavo."
+        },
         {
           "plugin": "reproductive-system",
           "text": "Модель может передавать из РП события ухода и развития, привычки и страхи ребёнка. Повторный отчёт о том же скачке времени не добавляет ещё один месяц. При удалении недавнего сообщения плагин может откатить связанные дату, возраст, потребности и опыт. Из «Семьи» убраны кнопки ручной перемотки месяца и проверки 20 сообщений; редактор профиля и корректировка опыта доступны по-прежнему."
@@ -11,8 +15,12 @@ const siteNews = [
       ]
     },
     "en": {
-      "title": "Reproductive System 5.0.0 — family life follows your story",
+      "title": "Scene 2.20.0 and Reproductive System 5.0.0",
       "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene updated to 2.20.0: sort gallery images by date or size, see image and thumbnail storage, and delete linked old-cache copies. Fixed old automatic-generation jobs replaying when returning to a chat. Studio offers a new image from text or recreation of a reference frame with selected characters, using its own connection or the chat settings. Fully restart Tavo after installing."
+        },
         {
           "plugin": "reproductive-system",
           "text": "The model can report care, development, habits and fears from roleplay. Repeated reports of the same time skip do not add another month. Deleting a recent message can restore its associated date, age, needs and XP. The Family tab no longer has the manual month-skip or 20-message check buttons; profile editing and manual XP adjustment remain available."
@@ -20,8 +28,12 @@ const siteNews = [
       ]
     },
     "zh": {
-      "title": "Reproductive System 5.0.0 — 家人随剧情一起成长",
+      "title": "Scene 2.20.0 与 Reproductive System 5.0.0",
       "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene 更新至 2.20.0：图库支持按日期或大小排序，显示图片和缩略图占用空间，并删除旧缓存中的关联副本。修复返回聊天后重复执行旧自动生成任务的问题。工作室可根据文字创建新图片，或用所选角色重现照片样例；支持独立连接或沿用聊天设置。安装后请完全重启 Tavo。"
+        },
         {
           "plugin": "reproductive-system",
           "text": "模型可以从角色扮演中记录照护、成长、习惯和害怕的事物。同一次时间跳转的重复报告不会再增加一个月。删除近期消息时，可以恢复相关日期、年龄、需求与经验。家庭页面移除了手动跳月和检查 20 条消息的按钮，仍可编辑档案和手动调整经验。"
