@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-19",
+    "ru": {
+      "title": "Reproductive System 5.0.5 — беременность в сюжете",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "Улучшено распознавание беременности из РП и срока в неделях или месяцах, доработан анализ истории чата. Установленная беременность защищена от случайного сброса при удалении или перегенерации сообщения. Обновлён блок «Сюжетные сведения»: срок, количество плодов, раскрытый пол, осведомлённость и отношение участников. Отчёты модели не перезаписывают защищённые данные автоматически; новые сведения можно подтвердить вручную."
+        }
+      ]
+    },
+    "en": {
+      "title": "Reproductive System 5.0.5 — pregnancy in your story",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "Improved pregnancy recognition from RP, gestation in weeks or months, and chat-history analysis. Established pregnancies are protected from accidental removal when a message is deleted or regenerated. Redesigned Story Information shows gestation, fetal count, revealed sex, awareness and attitudes. Model reports do not automatically overwrite protected data; new information can be explicitly confirmed."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Reproductive System 5.0.5 — 让怀孕融入剧情",
+      "items": [
+        {
+          "plugin": "reproductive-system",
+          "text": "改善从 RP 中识别怀孕、以周或月表达的孕期，以及聊天历史分析。删除或重新生成消息时，已建立的怀孕受到保护，不会被意外清除。新版剧情信息展示孕期、胎儿数量、已公开性别、双方知情程度与态度。模型报告不会自动覆盖受保护的数据，新信息可手动确认。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-17",
     "ru": {
       "title": "Scene 2.20.0 и Reproductive System 5.0.0",
