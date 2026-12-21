@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-21",
+    "ru": {
+      "title": "Scene 2.21.0 — комиксы NovelAI",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Обновлён промпт комиксов NovelAI: основной кадр до краёв, деталь сцены слева вверху и чиби без реплик справа внизу. Scene выбирает короткие дословные фразы и проверяет их по диалогу; неподтверждённые реплики пропускаются. Исправлен подсчёт героев в групповых сценах. Гардероб распознаёт полное и короткое имя или роль; при неясном владельце наряд пропускается только для текущего кадра, а выбор сохраняется."
+        }
+      ]
+    },
+    "en": {
+      "title": "Scene 2.21.0 — NovelAI comics",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Updated the NovelAI comic prompt for edge-to-edge artwork, a top-left scene-detail close-up and a silent bottom-right chibi. Scene selects short verbatim lines and checks them against the dialogue, omitting unverified lines. Fixed character counting in group scenes. Wardrobe matching recognizes full names, short names and roles; an unclear outfit assignment is skipped only for that frame, keeping your saved selection."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Scene 2.21.0 — NovelAI 漫画",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "更新 NovelAI 漫画提示词：主画面延伸至边缘，左上角展示场景细节特写，右下角为无台词的迷你角色。Scene 从原文选择短句并对照对话核实，省略无法确认的台词。修复多人场景的角色计数。衣橱支持全名、简称和角色身份；无法确定穿戴者时仅在当前画面跳过该服装，保留已保存的选择。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-19",
     "ru": {
       "title": "Reproductive System 5.0.5 — беременность в сюжете",
