@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-27",
+    "ru": {
+      "title": "Event Calendar 2.0.2 — время в ритме сюжета",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "Календарь запрашивает у ИИ скрытую дату и время завершения сцены, больше не угадывает время по репликам и не добавляет три минуты за ответ. Без полной метки сохраняет последнее подтверждённое время и показывает «Время не подтверждено». Часы можно поправить нажатием вверху календаря. Исправлено отображение времени до 1970 года; вкладка «Сегодня» следует за сменой дня, сохраняя открытой другую выбранную дату."
+        }
+      ]
+    },
+    "en": {
+      "title": "Event Calendar 2.0.2 — a clock that follows the story",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "The calendar asks the AI for a hidden date and time at the end of the scene, rather than guessing from dialogue or adding three minutes per reply. Without a complete report, it keeps the last confirmed time and shows “Time unconfirmed”. Tap the clock to adjust it manually. Fixed time display before 1970; Today follows the story into the next day while keeping any other selected date open."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Event Calendar 2.0.2 — 让时钟跟着剧情走",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "日历要求 AI 隐藏标注场景结束时的日期和时间，不再从对白猜测时间，也不再每条回复增加三分钟。没有完整标记时，保留上次确认的时间并显示“时间未确认”。点击顶部时钟可手动调整。修复 1970 年以前的时间显示；“今天”随剧情进入新一天，查看其他日期时则保持原页面。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-21",
     "ru": {
       "title": "Scene 2.21.0 — комиксы NovelAI",
