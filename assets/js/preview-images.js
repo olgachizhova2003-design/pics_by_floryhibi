@@ -86,20 +86,34 @@ const previewImages = {
   },
   "event-calendar": {
     "en": [
-      "event-calendar-en.webp",
-      "event-calendar-en-screen2.webp",
-      "event-calendar-en-screen3.webp"
+      "event-calendar-ru-neapolitan-light.webp",
+      "event-calendar-ru-sangria-light.webp",
+      "event-calendar-ru-calla-green-light.webp",
+      "event-calendar-ru-neapolitan-dark.webp",
+      "event-calendar-ru-sangria-dark.webp",
+      "event-calendar-ru-calla-green-dark.webp"
     ],
     "ru": [
-      "event-calendar-ru.webp",
-      "event-calendar-ru-screen2.webp",
-      "event-calendar-ru-screen3.webp"
+      "event-calendar-ru-neapolitan-light.webp",
+      "event-calendar-ru-sangria-light.webp",
+      "event-calendar-ru-calla-green-light.webp",
+      "event-calendar-ru-neapolitan-dark.webp",
+      "event-calendar-ru-sangria-dark.webp",
+      "event-calendar-ru-calla-green-dark.webp"
     ],
     "zh": [
-      "event-calendar-zh.webp",
-      "event-calendar-zh-screen2.webp",
-      "event-calendar-zh-screen3.webp"
-    ]
+      "event-calendar-ru-neapolitan-light.webp",
+      "event-calendar-ru-sangria-light.webp",
+      "event-calendar-ru-calla-green-light.webp",
+      "event-calendar-ru-neapolitan-dark.webp",
+      "event-calendar-ru-sangria-dark.webp",
+      "event-calendar-ru-calla-green-dark.webp"
+    ],
+    "note": {
+      "ru": "Скриншоты автора: три палитры в светлом и тёмном режиме.",
+      "en": "Screenshots provided by the author: three palettes in light and dark modes. The interface is shown in Russian.",
+      "zh": "作者提供的截图：三种配色的浅色与深色模式，界面显示为俄语。"
+    }
   },
   "facets": {
     "en": [

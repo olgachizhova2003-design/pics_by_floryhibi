@@ -25,7 +25,7 @@
 
 ## Версии плагинов
 
-Event Calendar обновлён **27 декабря 2026 года**, Scene — 21 декабря, Reproductive System — 19 декабря, Spotlight — 15 декабря. Остальные версии набора проверены 6 декабря 2026 года.
+Event Calendar обновлён **28 декабря 2026 года**, Scene — 21 декабря, Reproductive System — 19 декабря, Spotlight — 15 декабря. Остальные версии набора проверены 6 декабря 2026 года.
 
 | Плагин | Версия |
 | --- | --- |
@@ -41,7 +41,7 @@ Event Calendar обновлён **27 декабря 2026 года**, Scene — 2
 | Love Lab | 1.8.1 |
 | Recall | 1.3.0 |
 | Organizer | 1.1.0 |
-| Event Calendar | 2.0.2 |
+| Event Calendar | 2.2.0 |
 | Phone | 1.46.3 |
 | Reproductive System | 5.0.5 |
 | Prompt Debugger | 1.4.1 |

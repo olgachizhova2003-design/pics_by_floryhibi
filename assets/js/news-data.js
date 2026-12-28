@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-28",
+    "ru": {
+      "title": "Event Calendar 2.2.0 — стеклянные темы и три палитры",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "Новое оформление: Neapolitan, Sangria и Calla Green, каждая в светлом и тёмном режиме. В карточке — новая обложка и шесть скриншотов автора. Улучшено сохранение сюжетного времени при редактировании ответов, сетка месяца остаётся на месте, списки и фото загружаются постепенно. Лёгкий режим включён по умолчанию. При конфликте с регулярным событием можно пропустить только одно его повторение."
+        }
+      ]
+    },
+    "en": {
+      "title": "Event Calendar 2.2.0 — glass themes and three palettes",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "A new look: Neapolitan, Sangria and Calla Green, each in light and dark modes. The plugin page includes a new cover and six author-provided screenshots. Story time is preserved more reliably when editing replies; the month grid stays in place, and lists and photos load progressively. Lightweight mode is on by default. Schedule conflicts can be resolved by skipping just one recurring occurrence."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Event Calendar 2.2.0 — 玻璃主题与三种配色",
+      "items": [
+        {
+          "plugin": "event-calendar",
+          "text": "全新外观：Neapolitan、Sangria 和 Calla Green，每种均支持浅色与深色模式。插件页面新增封面和六张作者截图。改善编辑回复时的剧情时间保留；月历保持原位，列表与照片逐步加载。默认开启轻量模式；日程冲突时可仅跳过一次重复活动。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-27",
     "ru": {
       "title": "Event Calendar 2.0.2 — время в ритме сюжета",

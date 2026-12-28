@@ -413,6 +413,12 @@ const detailText = {
 };
 
 const previewCaptions = {
+  "event-calendar-neapolitan-light": ["Neapolitan · светлая тема", "Neapolitan · light theme", "Neapolitan · 浅色"],
+  "event-calendar-sangria-light": ["Sangria · светлая тема", "Sangria · light theme", "Sangria · 浅色"],
+  "event-calendar-calla-green-light": ["Calla Green · светлая тема", "Calla Green · light theme", "Calla Green · 浅色"],
+  "event-calendar-neapolitan-dark": ["Neapolitan · тёмная тема", "Neapolitan · dark theme", "Neapolitan · 深色"],
+  "event-calendar-sangria-dark": ["Sangria · тёмная тема", "Sangria · dark theme", "Sangria · 深色"],
+  "event-calendar-calla-green-dark": ["Calla Green · тёмная тема", "Calla Green · dark theme", "Calla Green · 深色"],
   "supernatural-codex-cover": ["Обложка кодекса", "Codex cover", "法典封面"],
   "supernatural-codex-contents": ["Энциклопедия существ", "Creature encyclopedia", "生物百科"],
   "supernatural-codex-profile": ["Анкета существа", "Creature profile", "生物档案"],
@@ -444,7 +450,7 @@ function previewGallery(id) {
   const shots = previewImages[id]?.[lang] || [];
   const translated = lang === "zh" && ["estate", "phone", "love-lab", "reproductive-system", "supernatural-codex"].includes(id);
   return `<section class="detail-gallery"><h3>${words.gallery}</h3>
-    ${shots.length ? `<p class="dialog-desc">${words.demo}${translated ? " " + words.translated : ""}</p><div class="preview-shots">
+    ${shots.length ? `<p class="dialog-desc">${previewImages[id]?.note?.[lang] || (words.demo + (translated ? " " + words.translated : ""))}</p><div class="preview-shots">
       ${shots.map(file => {
         const key = file.replace(/-(ru|en|zh)(?=-|\.)/, "").replace(/\.webp$/, "");
         const caption = previewCaptions[key]?.[Object.keys(detailText).indexOf(lang)];
