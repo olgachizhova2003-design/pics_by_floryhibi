@@ -86,12 +86,12 @@ const previewImages = {
   },
   "event-calendar": {
     "en": [
-      "event-calendar-ru-neapolitan-light.webp",
-      "event-calendar-ru-sangria-light.webp",
-      "event-calendar-ru-calla-green-light.webp",
-      "event-calendar-ru-neapolitan-dark.webp",
-      "event-calendar-ru-sangria-dark.webp",
-      "event-calendar-ru-calla-green-dark.webp"
+      "event-calendar-en-neapolitan-light.webp",
+      "event-calendar-en-sangria-light.webp",
+      "event-calendar-en-calla-green-light.webp",
+      "event-calendar-en-neapolitan-dark.webp",
+      "event-calendar-en-sangria-dark.webp",
+      "event-calendar-en-calla-green-dark.webp"
     ],
     "ru": [
       "event-calendar-ru-neapolitan-light.webp",
@@ -102,17 +102,17 @@ const previewImages = {
       "event-calendar-ru-calla-green-dark.webp"
     ],
     "zh": [
-      "event-calendar-ru-neapolitan-light.webp",
-      "event-calendar-ru-sangria-light.webp",
-      "event-calendar-ru-calla-green-light.webp",
-      "event-calendar-ru-neapolitan-dark.webp",
-      "event-calendar-ru-sangria-dark.webp",
-      "event-calendar-ru-calla-green-dark.webp"
+      "event-calendar-zh-neapolitan-light.webp",
+      "event-calendar-zh-sangria-light.webp",
+      "event-calendar-zh-calla-green-light.webp",
+      "event-calendar-zh-neapolitan-dark.webp",
+      "event-calendar-zh-sangria-dark.webp",
+      "event-calendar-zh-calla-green-dark.webp"
     ],
     "note": {
       "ru": "Скриншоты автора: три палитры в светлом и тёмном режиме.",
-      "en": "Screenshots provided by the author: three palettes in light and dark modes. The interface is shown in Russian.",
-      "zh": "作者提供的截图：三种配色的浅色与深色模式，界面显示为俄语。"
+      "en": "English interface previews with sample data: three palettes in light and dark modes.",
+      "zh": "简体中文界面演示截图（使用示例数据）：三种配色的浅色与深色模式。"
     }
   },
   "facets": {
