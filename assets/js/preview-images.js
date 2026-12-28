@@ -18,20 +18,40 @@ const previewImages = {
   },
   "scene": {
     "ru": [
-      "scene-ru-create.webp",
-      "scene-ru-models.webp",
-      "scene-ru-wardrobe.webp"
+      "scene-ru-mint-light.webp",
+      "scene-ru-mint-dark.webp",
+      "scene-ru-chrome-light.webp",
+      "scene-ru-chrome-dark.webp",
+      "scene-ru-matcha-light.webp",
+      "scene-ru-matcha-dark.webp",
+      "scene-ru-velvet-light.webp",
+      "scene-ru-velvet-dark.webp"
     ],
     "en": [
-      "scene-en-create.webp",
-      "scene-en-models.webp",
-      "scene-en-wardrobe.webp"
+      "scene-en-mint-light.webp",
+      "scene-en-mint-dark.webp",
+      "scene-en-chrome-light.webp",
+      "scene-en-chrome-dark.webp",
+      "scene-en-matcha-light.webp",
+      "scene-en-matcha-dark.webp",
+      "scene-en-velvet-light.webp",
+      "scene-en-velvet-dark.webp"
     ],
     "zh": [
-      "scene-zh-create.webp",
-      "scene-zh-models.webp",
-      "scene-zh-wardrobe.webp"
-    ]
+      "scene-zh-mint-light.webp",
+      "scene-zh-mint-dark.webp",
+      "scene-zh-chrome-light.webp",
+      "scene-zh-chrome-dark.webp",
+      "scene-zh-matcha-light.webp",
+      "scene-zh-matcha-dark.webp",
+      "scene-zh-velvet-light.webp",
+      "scene-zh-velvet-dark.webp"
+    ],
+    "note": {
+      "ru": "Скриншоты автора: четыре палитры в светлом и тёмном режиме.",
+      "en": "English interface previews: four palettes in light and dark modes. Sample settings.",
+      "zh": "简体中文界面演示：四套配色的浅色与深色模式，使用示例设置。"
+    }
   },
   "recall": {
     "ru": [

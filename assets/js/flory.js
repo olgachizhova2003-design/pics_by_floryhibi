@@ -413,6 +413,14 @@ const detailText = {
 };
 
 const previewCaptions = {
+  "scene-mint-light": ["Mint 6573 · светлая тема", "Mint 6573 · light mode", "Mint 6573 · 浅色"],
+  "scene-mint-dark": ["Mint 6573 · тёмная тема", "Mint 6573 · dark mode", "Mint 6573 · 深色"],
+  "scene-chrome-light": ["Baby Chrome · светлая тема", "Baby Chrome · light mode", "Baby Chrome · 浅色"],
+  "scene-chrome-dark": ["Baby Chrome · тёмная тема", "Baby Chrome · dark mode", "Baby Chrome · 深色"],
+  "scene-matcha-light": ["Garden Matcha · светлая тема", "Garden Matcha · light mode", "Garden Matcha · 浅色"],
+  "scene-matcha-dark": ["Garden Matcha · тёмная тема", "Garden Matcha · dark mode", "Garden Matcha · 深色"],
+  "scene-velvet-light": ["Velvet Fade · светлая тема", "Velvet Fade · light mode", "Velvet Fade · 浅色"],
+  "scene-velvet-dark": ["Velvet Fade · тёмная тема", "Velvet Fade · dark mode", "Velvet Fade · 深色"],
   "event-calendar-neapolitan-light": ["Neapolitan · светлая тема", "Neapolitan · light theme", "Neapolitan · 浅色"],
   "event-calendar-sangria-light": ["Sangria · светлая тема", "Sangria · light theme", "Sangria · 浅色"],
   "event-calendar-calla-green-light": ["Calla Green · светлая тема", "Calla Green · light theme", "Calla Green · 浅色"],
