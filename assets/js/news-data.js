@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2026-12-30",
+    "ru": {
+      "title": "Scene 3.0.1 — оформление сохраняется после перезапуска",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Исправлен сброс палитры после перезапуска Tavo. Палитра, светлая или тёмная тема и язык сохраняются для всех чатов; окно Scene и карточки иллюстраций используют общие настройки. Прежний выбор переносится автоматически, если он сохранился на устройстве. Если цвета уже сбросились, выбери их ещё раз в «Оформлении»."
+        }
+      ]
+    },
+    "en": {
+      "title": "Scene 3.0.1 — appearance survives a restart",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Fixed palette resets after restarting Tavo. Palette, light or dark mode and language are shared across all chats, the Scene panel and image cards. Previous selections are imported if still available on the device. If your colors already reset, choose them again in Appearance."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Scene 3.0.1 — 重启后保留外观设置",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "修复重启 Tavo 后配色重置的问题。所有聊天、Scene 面板与图片卡片共用配色、深浅模式和语言设置。设备上仍存在的旧设置会自动导入；若颜色已重置，请在外观设置中重新选择一次。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-28",
     "ru": {
       "title": "Scene 3.0.0 и Event Calendar 2.2.0",
