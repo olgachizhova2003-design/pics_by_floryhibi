@@ -413,6 +413,9 @@ const detailText = {
 };
 
 const previewCaptions = {
+  "recall": ["Neopolitan · светлая тема", "Neopolitan · light mode", "Neopolitan · 浅色"],
+  "recall-screen2": ["Sangria · тёмная тема", "Sangria · dark mode", "Sangria · 深色"],
+  "recall-screen3": ["Mint Pink · светлая тема", "Mint Pink · light mode", "Mint Pink · 浅色"],
   "scene-mint-light": ["Mint 6573 · светлая тема", "Mint 6573 · light mode", "Mint 6573 · 浅色"],
   "scene-mint-dark": ["Mint 6573 · тёмная тема", "Mint 6573 · dark mode", "Mint 6573 · 深色"],
   "scene-chrome-light": ["Baby Chrome · светлая тема", "Baby Chrome · light mode", "Baby Chrome · 浅色"],

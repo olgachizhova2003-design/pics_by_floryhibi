@@ -1,5 +1,47 @@
 const siteNews = [
   {
+    "date": "2026-12-31",
+    "ru": {
+      "title": "Scene 3.0.2 и Recall 2.0.0",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene 3.0.2: новые ответы остаются в очереди, пока плагин занят; исправлен пропуск автозапуска при задержке сохранения сообщения. При ручной генерации можно выбрать ответ для картинки, если за время подготовки появился новый. Карточки повторно проверяют сохранённый результат при задержке номера сообщения — без повторной генерации."
+        },
+        {
+          "plugin": "recall",
+          "text": "Recall 2.0.0: иллюстрированный дневник с тремя палитрами Neopolitan, Sangria и Mint Pink, светлыми и тёмными темами и сохранением оформления. Новые счётчики памяти, прогресс и очередь конспектов. Поиск по событиям, фактам, цитатам, отношениям, главам и аркам, включая частичные совпадения. При обрыве ответа моделью возможен повторный сбор по частям; неудачная попытка не сохраняет неполную память и не сдвигает прогресс. Дополнительные запросы могут оплачиваться провайдером. Требуется TavoAI 1.15.0+."
+        }
+      ]
+    },
+    "en": {
+      "title": "Scene 3.0.2 and Recall 2.0.0",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene 3.0.2 keeps new replies queued while busy and handles delayed message saves more reliably. When a new reply appears during manual prompt preparation, choose where to attach the image. Chat cards recheck saved results when message IDs arrive late, without another generation."
+        },
+        {
+          "plugin": "recall",
+          "text": "Recall 2.0.0 introduces an illustrated journal with Neopolitan, Sangria and Mint Pink palettes, light/dark modes and saved appearance preferences. New memory counters, progress and digest queue. Search events, facts, quotes, relationships, chapters and arcs, including partial matches. If a model hits its output limit, collection can retry in smaller parts; failed attempts neither save incomplete memories nor advance progress. Providers may charge for additional requests. Requires TavoAI 1.15.0+."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Scene 3.0.2 与 Recall 2.0.0",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Scene 3.0.2 在忙碌时保留新回复队列，修复消息延迟保存时漏掉自动绘图的问题。手动准备提示词期间若出现新回复，可选择图片对应的消息。消息编号延迟到达时，卡片会重新检查已保存的图片，无需再次生成。"
+        },
+        {
+          "plugin": "recall",
+          "text": "Recall 2.0.0 带来插画记忆日记：Neopolitan、Sangria、Mint Pink 三套配色，均支持浅深模式并保留外观设置。新增记忆计数、处理进度及摘要队列。可搜索事件、事实、原话、关系、章节和故事线，支持部分匹配。模型达到输出上限时可分段重试；失败不会保存不完整记忆或跳过当前进度。额外请求可能产生服务商费用。需要 TavoAI 1.15.0+。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-30",
     "ru": {
       "title": "Scene 3.0.1 — оформление сохраняется после перезапуска",

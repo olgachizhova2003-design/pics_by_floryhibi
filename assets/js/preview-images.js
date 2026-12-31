@@ -68,7 +68,8 @@ const previewImages = {
       "recall-zh.webp",
       "recall-zh-screen2.webp",
       "recall-zh-screen3.webp"
-    ]
+    ],
+    "note": {"ru": "Интерфейс Recall 2.0.0 с демонстрационным чатом: Neopolitan (светлая), Sangria (тёмная), Mint Pink (светлая).", "en": "Recall 2.0.0 with a demo chat: Neopolitan (light), Sangria (dark), Mint Pink (light). Native English interface.", "zh": "Recall 2.0.0 示例聊天界面：Neopolitan 浅色、Sangria 深色、Mint Pink 浅色，使用原生简体中文界面。"}
   },
   "prosepolisher": {
     "ru": [
