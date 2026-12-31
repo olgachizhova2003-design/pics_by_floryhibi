@@ -2,8 +2,12 @@ const siteNews = [
   {
     "date": "2026-12-31",
     "ru": {
-      "title": "Scene 3.0.2 и Recall 2.0.0",
+      "title": "Scene Director 3.0.0, Scene 3.0.2 и Recall 2.0.0",
       "items": [
+        {
+          "plugin": "scene-director",
+          "text": "Scene Director 3.0.0 — Director’s Cut: новая обложка, встроенные шрифты, иллюстрации и четыре палитры со светлым и тёмным режимами. Идеи с описаниями, скрытые ремарки, смена ракурса и события за кадром, избранные наборы команд и таймер сюжетных поворотов. Досье сюжетных линий, хроника-киноплёнка, пресеты атмосферы и три идеи в «Что если…?». Панель компактнее, вкладки подстраиваются под содержимое, несколько команд в ответе считаются одним дублем."
+        },
         {
           "plugin": "scene",
           "text": "Scene 3.0.2: новые ответы остаются в очереди, пока плагин занят; исправлен пропуск автозапуска при задержке сохранения сообщения. При ручной генерации можно выбрать ответ для картинки, если за время подготовки появился новый. Карточки повторно проверяют сохранённый результат при задержке номера сообщения — без повторной генерации."
@@ -15,8 +19,12 @@ const siteNews = [
       ]
     },
     "en": {
-      "title": "Scene 3.0.2 and Recall 2.0.0",
+      "title": "Scene Director 3.0.0, Scene 3.0.2 and Recall 2.0.0",
       "items": [
+        {
+          "plugin": "scene-director",
+          "text": "Scene Director 3.0.0 — Director’s Cut: a new cover, embedded fonts, illustrations and four palettes with light/dark modes. Ideas with descriptions, private notes, viewpoint changes, off-screen events, favorite command sets and a plot-twist timer. Thread dossiers, a filmstrip Chronicle, mood presets and three ideas in What If. A slimmer panel, content-sized tabs and one take per reply even with multiple commands."
+        },
         {
           "plugin": "scene",
           "text": "Scene 3.0.2 keeps new replies queued while busy and handles delayed message saves more reliably. When a new reply appears during manual prompt preparation, choose where to attach the image. Chat cards recheck saved results when message IDs arrive late, without another generation."
@@ -28,8 +36,12 @@ const siteNews = [
       ]
     },
     "zh": {
-      "title": "Scene 3.0.2 与 Recall 2.0.0",
+      "title": "Scene Director 3.0.0、Scene 3.0.2 与 Recall 2.0.0",
       "items": [
+        {
+          "plugin": "scene-director",
+          "text": "Scene Director 3.0.0 — Director’s Cut：新封面、内置字体、插画与四套浅深配色。灵感新增说明，可添加隐藏批注、切换视角、展示镜头外事件、收藏指令组合并定时安排剧情转折。剧情线档案、胶片式编年史、氛围预设，以及「如果……」中的三个剧情方向。面板更紧凑，各页高度随内容变化，同一回复的多条指令只计为一次拍摄。"
+        },
         {
           "plugin": "scene",
           "text": "Scene 3.0.2 在忙碌时保留新回复队列，修复消息延迟保存时漏掉自动绘图的问题。手动准备提示词期间若出现新回复，可选择图片对应的消息。消息编号延迟到达时，卡片会重新检查已保存的图片，无需再次生成。"

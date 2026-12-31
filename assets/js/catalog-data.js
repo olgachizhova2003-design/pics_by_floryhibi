@@ -30,7 +30,7 @@ ru:{
     {n:"Prompt Debugger",img:"assets/images/prompt-debugger.jpg",f:"prompt-debugger.tpg",d:"Показывает, сколько токенов тратит каждая генерация и из чего состоит промпт: пресет, карточка, персона, сработавшие записи лорбуков, история чата и ответ модели. Заполнение контекста, стоимость по вашим ценам, итоги за чат и кнопка «Оценить сейчас» до отправки.",t:["Токены","Отладка"]},
     {n:"Event Calendar",img:"assets/event-calendar.webp",f:"event-calendar.tpg",d:"Календарь ролевой: день, неделя и месяц, расписание персонажей, повторяющиеся события, задачи, напоминания и дневник с фото. Новое стеклянное оформление: Neapolitan, Sangria и Calla Green со светлым и тёмным режимами, встроенные шрифты без интернета. Лёгкий режим включён по умолчанию; длинные списки открываются частями, фото подгружаются при прокрутке. Подтверждённое сюжетное время сохраняется при правке ответа, даже если редактор убрал скрытую метку. Конфликтующий повтор события можно пропустить только на выбранную дату. Есть подарки по сюжету, защита сюрпризов, импорт, черновики и полная копия календаря; анализ ролевой через ИИ запускается вручную.",t:["Календарь","Расписание"]},
     {n:"Persona Atelier",img:"assets/images/persona-atelier.jpg",f:"persona-atelier.tpg",d:"Студия создания персонажей: собери персонажа или свою персону, нажимая на варианты-«таблетки» вместо пустых полей, а ИИ превратит выбор в цельную подробную анкету. Готовые архетипы, 10 коротких шагов, мудборд, редактор по разделам и экспорт прямо в Tavo или в Character Card V3.",t:["Персонажи","Персона"]},
-    {n:"Scene Director",img:"assets/images/scene-director.jpg",f:"scene-director.tpg",d:"ИИ-режиссёр для ролевой: тонкая строка под ответом бота помогает вести сюжет. 16 команд и рекомендации под твою историю, сюжетные линии, случайные события «Судьбы» с легендарными редкостями, атмосфера сцены, «Что если…?» и хроника. В чат ничего не добавляется, ИИ не решает за тебя.",t:["Сюжет","Режиссура"]}
+    {n:"Scene Director",img:"assets/scene-director.webp",f:"scene-director.tpg",d:"Scene Director 3.0.0 — Director’s Cut: новая обложка, встроенные шрифты, иллюстрации и четыре палитры со светлым и тёмным режимами. Идеи с описаниями, скрытые ремарки, смена ракурса и события за кадром, избранные наборы команд и таймер сюжетных поворотов. Досье сюжетных линий, хроника-киноплёнка, пресеты атмосферы и три идеи в «Что если…?». Панель компактнее, вкладки подстраиваются под содержимое, несколько команд в ответе считаются одним дублем.",t:["Сюжет","Режиссура"]}
   ],
   thTitle:"Темы",thLead:"Готовые темы оформления для TavoAI.",
   themes:[
@@ -79,7 +79,7 @@ en:{
     {n:"Prompt Debugger",img:"assets/images/prompt-debugger.jpg",f:"prompt-debugger.tpg",d:"Shows how many tokens every generation spends and what the prompt is made of: preset, card, persona, triggered lorebook entries, chat history and the model reply. Context fill, cost at your prices, per-chat totals and an “Estimate now” button before you send.",t:["Tokens","Debugging"]},
     {n:"Event Calendar",img:"assets/event-calendar.webp",f:"event-calendar.tpg",d:"A roleplay calendar with day, week and month views, character schedules, recurring events, tasks, reminders and a photo diary. New glass styling: Neapolitan, Sangria and Calla Green, each with light and dark modes and offline fonts. Lightweight mode is on by default; long lists open in batches and photos load as you scroll. Confirmed story time survives edits to the same reply even if the editor removes its hidden timestamp. Skip a conflicting recurring event for just one date. Includes story-driven gifts, surprise protection, imports, drafts and full backups; AI roleplay analysis starts manually.",t:["Calendar","Schedule"]},
     {n:"Persona Atelier",img:"assets/images/persona-atelier.jpg",f:"persona-atelier.tpg",d:"A character design studio: build a character or your own persona by tapping pill-shaped options instead of filling empty forms, and AI turns your choices into a coherent, detailed profile. Ready archetypes, 10 short steps, a moodboard, a section-by-section editor and export straight into Tavo or as Character Card V3.",t:["Characters","Persona"]},
-    {n:"Scene Director",img:"assets/images/scene-director.jpg",f:"scene-director.tpg",d:"An AI director for your roleplay: a slim strip under the bot’s reply helps you steer the story. 16 commands plus recommendations for your story, story threads, random Fate events with legendary rarities, scene atmosphere, “What if…?” and a chronicle. Nothing is added to the chat, and the AI never decides for you.",t:["Story","Directing"]}
+    {n:"Scene Director",img:"assets/scene-director.webp",f:"scene-director.tpg",d:"Scene Director 3.0.0 — Director’s Cut: a new cover, embedded fonts, illustrations and four palettes with light/dark modes. Ideas with descriptions, private notes, viewpoint changes, off-screen events, favorite command sets and a plot-twist timer. Thread dossiers, a filmstrip Chronicle, mood presets and three ideas in What If. A slimmer panel, content-sized tabs and one take per reply even with multiple commands.",t:["Story","Directing"]}
   ],
   thTitle:"Themes",thLead:"Ready-made interface themes for TavoAI.",
   themes:[
@@ -127,7 +127,7 @@ zh:{
     {n:"Prompt Debugger",img:"assets/images/prompt-debugger.jpg",f:"prompt-debugger.tpg",d:"显示每次生成消耗多少 token，以及提示词由哪些部分组成：预设、角色卡、人设、触发的世界书条目、聊天记录和模型回复。上下文占用、按您的价格计算费用、聊天累计，以及发送前的“立即估算”按钮。",t:["Token","调试"]},
     {n:"Event Calendar",img:"assets/event-calendar.webp",f:"event-calendar.tpg",d:"角色扮演日历：日、周、月视图，角色日程、重复活动、任务、提醒及照片日记。全新玻璃外观：Neapolitan、Sangria 和 Calla Green，每种均支持浅色与深色模式，字体可离线使用。默认开启轻量模式，长列表分批显示，照片随滚动加载。修改同一条回复时，即使编辑器移除隐藏时间标记，也会保留已确认的剧情时间。冲突的重复活动可仅跳过选定日期。支持剧情礼物、防剧透、导入、草稿与完整备份；AI 剧情分析需手动启动。",t:["日历","日程"]},
     {n:"Persona Atelier",img:"assets/images/persona-atelier.jpg",f:"persona-atelier.tpg",d:"角色设计工作室：点选药丸形选项来打造角色或你自己的人设，无需面对空白表单，AI 会把你的选择写成连贯、详细的档案。现成原型、10 个简短步骤、情绪板、分段编辑器，可直接在 Tavo 中创建或导出 Character Card V3。",t:["角色","人设"]},
-    {n:"Scene Director",img:"assets/images/scene-director.jpg",f:"scene-director.tpg",d:"角色扮演的 AI 导演：角色回复下方的细长导演条帮你掌控剧情。16 个指令与为你的故事定制的推荐、剧情线、带传说稀有度的“命运”随机事件、场景氛围、“如果……？”和编年史。聊天中不会添加任何内容，AI 绝不替你做决定。",t:["剧情","导演"]}
+    {n:"Scene Director",img:"assets/scene-director.webp",f:"scene-director.tpg",d:"Scene Director 3.0.0 — Director’s Cut：新封面、内置字体、插画与四套浅深配色。灵感新增说明，可添加隐藏批注、切换视角、展示镜头外事件、收藏指令组合并定时安排剧情转折。剧情线档案、胶片式编年史、氛围预设，以及「如果……」中的三个剧情方向。面板更紧凑，各页高度随内容变化，同一回复的多条指令只计为一次拍摄。",t:["剧情","导演"]}
   ],
   thTitle:"主题",thLead:"适用于 TavoAI 的现成界面主题。",
   themes:[
@@ -165,7 +165,7 @@ const pluginDownloads = {
   },
   "scene-director.tpg": {
     "file": "🎬 Scene Director by @floryhibi.tpg",
-    "version": "2.1.1"
+    "version": "3.0.0"
   },
   "estate.tpg": {
     "file": "🏠 Estate by @floryhibi.tpg",

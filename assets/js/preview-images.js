@@ -320,22 +320,42 @@ const previewImages = {
     ]
   },
   "scene-director": {
-    "en": [
-      "scene-director-en.webp",
-      "scene-director-en-screen2.webp",
-      "scene-director-en-screen3.webp"
-    ],
     "ru": [
-      "scene-director-ru.webp",
-      "scene-director-ru-screen2.webp",
-      "scene-director-ru-screen3.webp"
+        "scene-director-ru-neopolitan-light.webp",
+        "scene-director-ru-neopolitan-dark.webp",
+        "scene-director-ru-winter-cherry-light.webp",
+        "scene-director-ru-winter-cherry-dark.webp",
+        "scene-director-ru-midnight-violet-light.webp",
+        "scene-director-ru-midnight-violet-dark.webp",
+        "scene-director-ru-old-hollywood-light.webp",
+        "scene-director-ru-old-hollywood-dark.webp"
+    ],
+    "en": [
+        "scene-director-en-neopolitan-light.webp",
+        "scene-director-en-neopolitan-dark.webp",
+        "scene-director-en-winter-cherry-light.webp",
+        "scene-director-en-winter-cherry-dark.webp",
+        "scene-director-en-midnight-violet-light.webp",
+        "scene-director-en-midnight-violet-dark.webp",
+        "scene-director-en-old-hollywood-light.webp",
+        "scene-director-en-old-hollywood-dark.webp"
     ],
     "zh": [
-      "scene-director-zh.webp",
-      "scene-director-zh-screen2.webp",
-      "scene-director-zh-screen3.webp"
-    ]
-  },
+        "scene-director-zh-neopolitan-light.webp",
+        "scene-director-zh-neopolitan-dark.webp",
+        "scene-director-zh-winter-cherry-light.webp",
+        "scene-director-zh-winter-cherry-dark.webp",
+        "scene-director-zh-midnight-violet-light.webp",
+        "scene-director-zh-midnight-violet-dark.webp",
+        "scene-director-zh-old-hollywood-light.webp",
+        "scene-director-zh-old-hollywood-dark.webp"
+    ],
+    "note": {
+        "ru": "Интерфейс Scene Director 3.0.0: четыре палитры в светлом и тёмном режимах. Демонстрационные настройки.",
+        "en": "Scene Director 3.0.0: four palettes in light and dark modes. Native English interface with demo settings.",
+        "zh": "Scene Director 3.0.0：四套配色的浅色与深色模式。原生简体中文界面，使用示例设置。"
+    }
+},
   "supernatural-codex": {
     "en": [
       "supernatural-codex-en-cover.webp",

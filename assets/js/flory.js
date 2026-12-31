@@ -413,6 +413,14 @@ const detailText = {
 };
 
 const previewCaptions = {
+  "scene-director-neopolitan-light": ["Neopolitan · светлая тема", "Neopolitan · light mode", "Neopolitan · 浅色"],
+  "scene-director-neopolitan-dark": ["Neopolitan · тёмная тема", "Neopolitan · dark mode", "Neopolitan · 深色"],
+  "scene-director-winter-cherry-light": ["Winter Cherry · светлая тема", "Winter Cherry · light mode", "Winter Cherry · 浅色"],
+  "scene-director-winter-cherry-dark": ["Winter Cherry · тёмная тема", "Winter Cherry · dark mode", "Winter Cherry · 深色"],
+  "scene-director-midnight-violet-light": ["Midnight Violet · светлая тема", "Midnight Violet · light mode", "Midnight Violet · 浅色"],
+  "scene-director-midnight-violet-dark": ["Midnight Violet · тёмная тема", "Midnight Violet · dark mode", "Midnight Violet · 深色"],
+  "scene-director-old-hollywood-light": ["Old Hollywood · светлая тема", "Old Hollywood · light mode", "Old Hollywood · 浅色"],
+  "scene-director-old-hollywood-dark": ["Old Hollywood · тёмная тема", "Old Hollywood · dark mode", "Old Hollywood · 深色"],
   "recall": ["Neopolitan · светлая тема", "Neopolitan · light mode", "Neopolitan · 浅色"],
   "recall-screen2": ["Sangria · тёмная тема", "Sangria · dark mode", "Sangria · 深色"],
   "recall-screen3": ["Mint Pink · светлая тема", "Mint Pink · light mode", "Mint Pink · 浅色"],
