@@ -413,6 +413,8 @@ const detailText = {
 };
 
 const previewCaptions = {
+  "scene-neopolitan-light": ["Neopolitan · светлая тема", "Neopolitan · light mode", "Neopolitan · 浅色"],
+  "scene-neopolitan-dark": ["Neopolitan · тёмная тема", "Neopolitan · dark mode", "Neopolitan · 深色"],
   "scene-director-neopolitan-light": ["Neopolitan · светлая тема", "Neopolitan · light mode", "Neopolitan · 浅色"],
   "scene-director-neopolitan-dark": ["Neopolitan · тёмная тема", "Neopolitan · dark mode", "Neopolitan · 深色"],
   "scene-director-winter-cherry-light": ["Winter Cherry · светлая тема", "Winter Cherry · light mode", "Winter Cherry · 浅色"],

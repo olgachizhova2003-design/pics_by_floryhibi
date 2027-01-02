@@ -25,7 +25,7 @@
 
 ## Версии плагинов
 
-Scene Director, Scene и Recall обновлены **31 декабря 2026 года**, Event Calendar — 28 декабря, Reproductive System — 19 декабря, Spotlight — 15 декабря. Остальные версии набора проверены 6 декабря 2026 года.
+Scene обновлён **1 января 2027 года**, Scene Director и Recall — 31 декабря 2026 года, Event Calendar — 28 декабря, Reproductive System — 19 декабря, Spotlight — 15 декабря. Остальные версии набора проверены 6 декабря 2026 года.
 
 | Плагин | Версия |
 | --- | --- |
@@ -34,7 +34,7 @@ Scene Director, Scene и Recall обновлены **31 декабря 2026 го
 | Supernatural Codex | 2.4.1 |
 | Facets | 1.3.1 |
 | Scene Director | 3.0.0 |
-| Scene | 3.0.2 |
+| Scene | 4.0.0 |
 | Spotlight | 3.1.0 |
 | Estate | 1.3.1 |
 | Observer | 2.4.0 |

@@ -1,5 +1,35 @@
 const siteNews = [
   {
+    "date": "2027-01-01",
+    "ru": {
+      "title": "Scene 4.0.0 — история в кадрах",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Пять палитр со светлыми и тёмными вариантами, включая Neopolitan. Расширенные профили героев и NPC: несколько образов, псевдонимы, личные исключения и до шести фото на образ. Свои наряды в дополнение к 409 встроенным, девять форматов снимков, локации и память деталей. «Мастерская», 9 источников света, 6 световых эффектов и общая коллекция стилей. Быстрый старт NovelAI v5 и предпросмотр запроса перед отправкой. Единая галерея чатов и «Студии»: главы, календарь, поиск, альбомы, коллажи, сравнение кадров, экспорт ZIP и HTML. Фоторедактор сохраняет копии с фильтрами, кадрированием, рамками, подписями и датами без повторной генерации. Улучшены автогенерация и резервное копирование; перенос данных не включает API-ключи."
+        }
+      ]
+    },
+    "en": {
+      "title": "Scene 4.0.0 — a story in frames",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "Five palettes with light and dark modes, including Neopolitan. Expanded character and NPC profiles: multiple looks, aliases, personal exclusions and up to six photos per look. Add personal outfits alongside 409 built-in looks; choose nine photo formats and save locations and details in memory. Workshop, nine light sources, six lighting effects and shared styles. Quick NovelAI v5 setup and request previews before sending. A unified chat and Studio gallery adds chapters, a calendar, search, albums, collages, comparisons and ZIP/HTML export. Save edited copies with filters, crop, frames, captions and dates without generating again. Improved automatic drawing and backups; data transfers exclude API keys."
+        }
+      ]
+    },
+    "zh": {
+      "title": "Scene 4.0.0 — 镜头里的故事",
+      "items": [
+        {
+          "plugin": "scene",
+          "text": "五套配色均支持浅深模式，新增 Neopolitan。扩展角色与 NPC 档案：多个造型、别名、个人排除项，每种造型最多六张参考图。可在 409 套内置服装之外添加个人穿搭，选择九种照片形式，保存地点与细节记忆。新增工作室工具、九种光源、六种光影效果与共享风格。支持 NovelAI v5 快速连接及发送前预览。统一聊天与工作室图库支持章节、日历、搜索、专辑、拼图、对比及 ZIP/HTML 导出。编辑器可添加滤镜、裁剪、边框、说明和日期，保存副本无需再次生成。改进自动绘图与备份，数据迁移不包含 API 密钥。"
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-31",
     "ru": {
       "title": "Scene Director 3.0.0, Scene 3.0.2 и Recall 2.0.0",

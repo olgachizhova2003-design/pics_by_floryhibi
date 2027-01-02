@@ -18,6 +18,8 @@ const previewImages = {
   },
   "scene": {
     "ru": [
+      "scene-ru-neopolitan-light.webp",
+      "scene-ru-neopolitan-dark.webp",
       "scene-ru-mint-light.webp",
       "scene-ru-mint-dark.webp",
       "scene-ru-chrome-light.webp",
@@ -28,6 +30,8 @@ const previewImages = {
       "scene-ru-velvet-dark.webp"
     ],
     "en": [
+      "scene-en-neopolitan-light.webp",
+      "scene-en-neopolitan-dark.webp",
       "scene-en-mint-light.webp",
       "scene-en-mint-dark.webp",
       "scene-en-chrome-light.webp",
@@ -38,6 +42,8 @@ const previewImages = {
       "scene-en-velvet-dark.webp"
     ],
     "zh": [
+      "scene-zh-neopolitan-light.webp",
+      "scene-zh-neopolitan-dark.webp",
       "scene-zh-mint-light.webp",
       "scene-zh-mint-dark.webp",
       "scene-zh-chrome-light.webp",
@@ -48,9 +54,9 @@ const previewImages = {
       "scene-zh-velvet-dark.webp"
     ],
     "note": {
-      "ru": "Скриншоты автора: четыре палитры в светлом и тёмном режиме.",
-      "en": "English interface previews: four palettes in light and dark modes. Sample settings.",
-      "zh": "简体中文界面演示：四套配色的浅色与深色模式，使用示例设置。"
+      "ru": "Интерфейс Scene 4.0.0: пять палитр в светлом и тёмном режиме. Демонстрационные настройки.",
+      "en": "Scene 4.0.0 interface previews: five palettes in light and dark modes. Native English interface with demo settings.",
+      "zh": "Scene 4.0.0 原生简体中文界面：五套配色的浅色与深色模式，使用示例设置。"
     }
   },
   "recall": {
